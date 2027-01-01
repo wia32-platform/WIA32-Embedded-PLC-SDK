@@ -65,9 +65,9 @@ java -jar 3osheet.jar
 
 ## 🔗 Related Repositories
 
-* **[WIA32_PLC_G030F6P6](https://github.com)** — Microcontroller runtime & VM source code
-* **[3osheetIDE](https://github.com)** — IDE source code
-* **[wia32-asm](https://github.com)** — Compiler source code
+* **[WIA32_PLC_G030F6P6](https://github.com/wia32-platform/WIA32_PLC_G030F6P6)** — Microcontroller runtime & VM source code
+* **[3osheetIDE]([https://github.com](https://github.com/wia32-platform/3osheetIDE))** — IDE source code
+* **[wia32-asm]([https://github.com/wia32-platform/wia32-asm])** — Compiler source code
 
 ---
 
