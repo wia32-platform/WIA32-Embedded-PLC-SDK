@@ -1,0 +1,744 @@
+Archive member included to satisfy reference by file (symbol)
+
+  {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_uqi.o)
+                                AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o (__gnu_thumb1_case_uqi)
+  {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_shi.o)
+                                AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o (__gnu_thumb1_case_shi)
+  {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_uhi.o)
+                                AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o (__gnu_thumb1_case_uhi)
+  {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+                                AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o (__aeabi_uidiv)
+  {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+                                AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o (__aeabi_idiv)
+  {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+                                {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+
+Discarded input sections
+
+ .data          0x00000000        0x0   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_uqi.o)
+ .bss           0x00000000        0x0   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_uqi.o)
+ .data          0x00000000        0x0   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_shi.o)
+ .bss           0x00000000        0x0   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_shi.o)
+ .data          0x00000000        0x0   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_uhi.o)
+ .bss           0x00000000        0x0   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_uhi.o)
+ .data          0x00000000        0x0   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .bss           0x00000000        0x0   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .data          0x00000000        0x0   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+ .bss           0x00000000        0x0   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+ .data          0x00000000        0x0   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+RAM              0x20000000         0x00002000         xrw
+FLASH            0x08000000         0x00005000         xr
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD CMakeFiles/WIA32G030.elf.dir/Core/Src/main.c.obj
+LOAD   AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+LOAD CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/Core/Src/stm32g0xx_it.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/Core/Src/system_clock.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/Core/Src/tinylibc.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/VM/src/CRC.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/VM/src/FlashInterface.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/VM/src/Modes.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualContext.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualExtfn.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualJump.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMath.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMov.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/VM/src/modbus.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/VM/src/rtc.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/VM/src/vm_run.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/VM/src/vm_verify.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/WDT.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/adc.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/crc.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/flash.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/gpio.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/rtc.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/system.c.obj
+LOAD CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/uart.c.obj
+LOAD   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a
+LOAD   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libm.a
+LOAD   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a
+START GROUP
+LOAD   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a
+LOAD   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a
+END GROUP
+START GROUP
+LOAD   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a
+LOAD   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a
+END GROUP
+                0x20002000                        _estack = (ORIGIN (RAM) + LENGTH (RAM))
+                0x00000000                        _Min_Heap_Size = 0x0
+                0x00000400                        _Min_Stack_Size = 0x400
+
+.isr_vector     0x08000000       0xb8
+                0x08000000                        . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x08000000       0xb8   AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+                0x08000000                g_vector_table
+                0x080000b8                        . = ALIGN (0x4)
+
+.text           0x080000b8     0x3b9c
+                0x080000b8                        . = ALIGN (0x4)
+ *(.text)
+ .text          0x080000b8     0x3874   AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+                0x080000c2                HardFault_Handler
+                0x08002978                memcpy
+                0x08002a84                memset
+                0x0800331e                Reset_Handler
+ .text          0x0800392c       0x14   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_uqi.o)
+                0x0800392c                __gnu_thumb1_case_uqi
+ .text          0x08003940       0x14   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_shi.o)
+                0x08003940                __gnu_thumb1_case_shi
+ .text          0x08003954       0x14   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_uhi.o)
+                0x08003954                __gnu_thumb1_case_uhi
+ .text          0x08003968      0x114   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+                0x08003968                __aeabi_uidiv
+                0x08003968                __udivsi3
+                0x08003a74                __aeabi_uidivmod
+ .text          0x08003a7c      0x1d4   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+                0x08003a7c                __divsi3
+                0x08003a7c                __aeabi_idiv
+                0x08003c48                __aeabi_idivmod
+ .text          0x08003c50        0x4   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+                0x08003c50                __aeabi_idiv0
+                0x08003c50                __aeabi_ldiv0
+ *(.text*)
+ *(.glue_7)
+ .glue_7        0x08003c54        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x08003c54        0x0 linker stubs
+ *(.eh_frame)
+ *(.init)
+ *(.fini)
+                0x08003c54                        . = ALIGN (0x4)
+                0x08003c54                        _etext = .
+
+.vfp11_veneer   0x08003c54        0x0
+ .vfp11_veneer  0x08003c54        0x0 linker stubs
+
+.v4_bx          0x08003c54        0x0
+ .v4_bx         0x08003c54        0x0 linker stubs
+
+.iplt           0x08003c54        0x0
+ .iplt          0x08003c54        0x0   AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+
+.rodata         0x08003c54      0x424
+                0x08003c54                        . = ALIGN (0x4)
+ *(.rodata)
+ .rodata        0x08003c54      0x424   AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+ *(.rodata*)
+                0x08004078                        . = ALIGN (0x4)
+
+.rel.dyn        0x08004078        0x0
+ .rel.iplt      0x08004078        0x0   AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+
+.ARM.extab      0x08004078        0x0
+                0x08004078                        . = ALIGN (0x4)
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+                0x08004078                        . = ALIGN (0x4)
+
+.ARM            0x08004078        0x0
+                0x08004078                        . = ALIGN (0x4)
+                0x08004078                        __exidx_start = .
+ *(.ARM.exidx*)
+                0x08004078                        __exidx_end = .
+                0x08004078                        . = ALIGN (0x4)
+
+.preinit_array  0x08004078        0x0
+                0x08004078                        . = ALIGN (0x4)
+                [!provide]                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array*)
+                [!provide]                        PROVIDE (__preinit_array_end = .)
+                0x08004078                        . = ALIGN (0x4)
+
+.init_array     0x08004078        0x0
+                0x08004078                        . = ALIGN (0x4)
+                [!provide]                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array*)
+                [!provide]                        PROVIDE (__init_array_end = .)
+                0x08004078                        . = ALIGN (0x4)
+
+.fini_array     0x08004078        0x0
+                0x08004078                        . = ALIGN (0x4)
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array*)
+                [!provide]                        PROVIDE (__fini_array_end = .)
+                0x08004078                        . = ALIGN (0x4)
+                0x08004078                        _sidata = LOADADDR (.data)
+
+.data           0x20000000        0x8 load address 0x08004078
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data)
+ .data          0x20000000        0x8   AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+ *(.data*)
+ *(.RamFunc)
+ *(.RamFunc*)
+                0x20000008                        . = ALIGN (0x4)
+                0x20000008                        _edata = .
+
+.igot.plt       0x20000008        0x0 load address 0x08004080
+ .igot.plt      0x20000008        0x0   AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+                0x20000008                        . = ALIGN (0x4)
+
+.bss            0x20000008     0x15e8 load address 0x08004080
+                0x20000008                        _sbss = .
+                0x20000008                        __bss_start__ = _sbss
+ *(.bss)
+ .bss           0x20000008      0x5e8   AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+ *(.bss*)
+ .bss._vm_ram   0x200005f0     0x1000   AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+                0x200005f0                vm_ram_storage
+ *(COMMON)
+                0x200015f0                        . = ALIGN (0x4)
+                0x200015f0                        _ebss = .
+                0x200015f0                        __bss_end__ = _ebss
+
+._user_heap_stack
+                0x200015f0      0x400 load address 0x08004080
+                0x200015f0                        . = ALIGN (0x8)
+                [!provide]                        PROVIDE (end = .)
+                [!provide]                        PROVIDE (_end = .)
+                0x200015f0                        . = (. + _Min_Heap_Size)
+                0x200019f0                        . = (. + _Min_Stack_Size)
+ *fill*         0x200015f0      0x400 
+                0x200019f0                        . = ALIGN (0x8)
+                0x00000001                        ASSERT (((SIZEOF (.init_array) == 0x0) && (SIZEOF (.preinit_array) == 0x0)), static constructors are not run by the startup code)
+
+/DISCARD/
+ libc.a(*)
+ libm.a(*)
+ libgcc.a(*)
+
+.ARM.attributes
+                0x00000000       0x2a
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x00000000       0x2a   AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+ .ARM.attributes
+                0x0000002a       0x1e   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_uqi.o)
+ .ARM.attributes
+                0x00000048       0x1e   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_shi.o)
+ .ARM.attributes
+                0x00000066       0x1e   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_uhi.o)
+ .ARM.attributes
+                0x00000084       0x1e   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x000000a2       0x1e   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+ .ARM.attributes
+                0x000000c0       0x1e   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+OUTPUT(WIA32G030.elf elf32-littlearm)
+LOAD linker stubs
+LOAD   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc.a
+LOAD   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libm.a
+LOAD   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a
+
+.comment        0x00000000       0x45
+ .comment       0x00000000       0x45   AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+                                 0x46 (size before relaxing)
+
+.debug_line_str
+                0x00000000       0xc9
+ .debug_line_str
+                0x00000000       0xc9   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_uqi.o)
+ .debug_line_str
+                0x000000c9       0xc9   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_shi.o)
+ .debug_line_str
+                0x000000c9       0xc9   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_uhi.o)
+ .debug_line_str
+                0x000000c9       0xc9   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .debug_line_str
+                0x000000c9       0xc9   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+ .debug_line_str
+                0x000000c9       0xc9   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+
+.debug_frame    0x00000000       0x40
+ .debug_frame   0x00000000       0x20   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .debug_frame   0x00000020       0x20   {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+
+Cross Reference Table
+
+Symbol                                            File
+ADC1_IRQHandler                                   CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+ADC_Get                                           CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/adc.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+ADC_GetMilliVolts                                 CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/adc.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+ADC_GetRaw                                        CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/adc.c.obj (symbol from plugin)
+ADC_GetVddaMilliVolts                             CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/adc.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+ADC_Init                                          CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/adc.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/main.c.obj (symbol from plugin)
+ADC_Tick1ms                                       CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/adc.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+ADD                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMath.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+ADDI                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMath.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+ADDM                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMath.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+ADDRH                                             CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+ADDRL                                             CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+AND                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+ANDI                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+ANDM                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+CALL                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualContext.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+CBIT                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+DIV                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMath.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+DIVI                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMath.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+DIVM                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMath.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+DMA1_Ch4_5_DMAMUX1_OVR_IRQHandler                 CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+DMA1_Channel1_IRQHandler                          CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+DMA1_Channel2_3_IRQHandler                        CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+Default_Handler                                   CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+EXTFN                                             CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+EXTI0_1_IRQHandler                                CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+EXTI2_3_IRQHandler                                CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+EXTI4_15_IRQHandler                               CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+Error_Handler                                     CMakeFiles/WIA32G030.elf.dir/Core/Src/main.c.obj (symbol from plugin)
+ExtfnIo                                           CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+ExtfnModbus                                       CMakeFiles/WIA32G030.elf.dir/VM/src/modbus.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+ExtfnRtc                                          CMakeFiles/WIA32G030.elf.dir/VM/src/rtc.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+FLASH_IMG_AreaPresent                             CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/flash.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/FlashInterface.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+FLASH_IMG_EraseSector                             CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/flash.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/FlashInterface.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+FLASH_IMG_FillWithZeros                           CMakeFiles/WIA32G030.elf.dir/VM/src/FlashInterface.c.obj (symbol from plugin)
+FLASH_IMG_LoadProgram                             CMakeFiles/WIA32G030.elf.dir/VM/src/FlashInterface.c.obj (symbol from plugin)
+FLASH_IMG_Lock                                    CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/flash.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/FlashInterface.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+FLASH_IMG_ProgramDoubleWords                      CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/flash.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/FlashInterface.c.obj (symbol from plugin)
+FLASH_IMG_ReadBytes                               CMakeFiles/WIA32G030.elf.dir/VM/src/FlashInterface.c.obj (symbol from plugin)
+FLASH_IMG_ReadCRC                                 CMakeFiles/WIA32G030.elf.dir/VM/src/FlashInterface.c.obj (symbol from plugin)
+FLASH_IMG_ReadImageInfo                           CMakeFiles/WIA32G030.elf.dir/VM/src/FlashInterface.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+FLASH_IMG_SaveImage                               CMakeFiles/WIA32G030.elf.dir/VM/src/FlashInterface.c.obj (symbol from plugin)
+FLASH_IMG_SaveProgram                             CMakeFiles/WIA32G030.elf.dir/VM/src/FlashInterface.c.obj (symbol from plugin)
+FLASH_IMG_Unlock                                  CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/flash.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/FlashInterface.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+FLASH_IMG_WriteBytes                              CMakeFiles/WIA32G030.elf.dir/VM/src/FlashInterface.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+FLASH_IMG_WriteCRC                                CMakeFiles/WIA32G030.elf.dir/VM/src/FlashInterface.c.obj (symbol from plugin)
+FLASH_IMG_WriteImageHeader                        CMakeFiles/WIA32G030.elf.dir/VM/src/FlashInterface.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+FLASH_IRQHandler                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+HW_ButtonPressed                                  CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/gpio.c.obj (symbol from plugin)
+HW_CRC16_Modbus                                   CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/crc.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/modbus.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/FlashInterface.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+HW_CRC_Init                                       CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/crc.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/main.c.obj (symbol from plugin)
+HardFault_Handler                                   AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/stm32g0xx_it.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+I2C1_IRQHandler                                   CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+I2C2_IRQHandler                                   CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+IO_ClearOutputs                                   CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/gpio.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+IO_Counter                                        CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+IO_CountersReset                                  CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+IO_HwInit                                         CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/gpio.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+IO_Init                                           CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/gpio.c.obj (symbol from plugin)
+IO_OutputsOff                                     CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/gpio.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/Modes.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+IO_ReadInputs                                     CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+IO_ReadInputsRaw                                  CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/gpio.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+IO_ReadOutputs                                    CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/gpio.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+IO_SetOutputs                                     CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/gpio.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+IO_TakeFall                                       CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+IO_TakeRise                                       CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+IO_Tick1ms                                        CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/vm_run.c.obj (symbol from plugin)
+IO_ToggleOutputs                                  CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/gpio.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+IO_WdgInit                                        CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/WDT.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/main.c.obj (symbol from plugin)
+IO_WriteOutputs                                   CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/gpio.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+InitInstruction                                   CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/main.c.obj (symbol from plugin)
+JFLSE                                             CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualJump.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+JGEQ                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualJump.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+JGRE                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualJump.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+JISBIT                                            CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualJump.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+JISMSK                                            CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualJump.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+JLEQ                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualJump.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+JMP                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualJump.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+JMPI                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualJump.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+JNEQL                                             CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualJump.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+JNOBIT                                            CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualJump.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+JTRUE                                             CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualJump.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+LDB                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+LDBI                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+LDPHY                                             CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+LDR                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+LDRI                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+LDW                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+LDWI                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+MODE                                              CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+MODEERROR                                         CMakeFiles/WIA32G030.elf.dir/VM/src/Modes.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+MODENOTASKS                                       CMakeFiles/WIA32G030.elf.dir/VM/src/Modes.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+MODEPREEMPT                                       CMakeFiles/WIA32G030.elf.dir/VM/src/Modes.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+MODEPREEMPTWAIT                                   CMakeFiles/WIA32G030.elf.dir/VM/src/Modes.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+MODERUN                                           CMakeFiles/WIA32G030.elf.dir/VM/src/Modes.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+MODETASKMANAGER                                   CMakeFiles/WIA32G030.elf.dir/VM/src/Modes.c.obj (symbol from plugin)
+MODEUARTRX                                        CMakeFiles/WIA32G030.elf.dir/VM/src/Modes.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+MOV                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMov.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+MOVARR                                            CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMov.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+MOVI                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMov.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+MUL                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMath.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+MULI                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMath.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+MULM                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMath.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+MX_GPIO_Init                                      CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/gpio.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/main.c.obj (symbol from plugin)
+NANDM                                             CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+NMI_Handler                                       CMakeFiles/WIA32G030.elf.dir/Core/Src/stm32g0xx_it.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+NOP                                               CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+NOT                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+OR                                                CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+ORI                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+ORM                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+POP                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualContext.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+PROGRAM                                           CMakeFiles/WIA32G030.elf.dir/VM/src/Modes.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+PUSH                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualContext.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+PendSV_Handler                                    CMakeFiles/WIA32G030.elf.dir/Core/Src/stm32g0xx_it.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+Port_IrqRestore                                   CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/system.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/rtc.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/modbus.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+Port_IrqSave                                      CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/system.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/rtc.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/modbus.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+Port_RtcGet                                       CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/rtc.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/rtc.c.obj (symbol from plugin)
+Port_RtcInit                                      CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/rtc.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/main.c.obj (symbol from plugin)
+Port_RtcSet                                       CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/rtc.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/rtc.c.obj (symbol from plugin)
+Port_RtcStatus                                    CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/rtc.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/rtc.c.obj (symbol from plugin)
+Port_Tick1msStart                                 CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/system.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+RBIT                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+RCC_IRQHandler                                    CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+RET                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualContext.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+RTC_TAMP_IRQHandler                               CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+RWCNTX                                            CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualContext.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+Reset_Handler                                       AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+SAR                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+SARI                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+SBIT                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+SDB                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+SDBI                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+SDPHY                                             CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+SDR                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+SDRI                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+SDW                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+SDWI                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+SHL                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+SHLI                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+SHR                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+SHRI                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+SPI1_IRQHandler                                   CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+SPI2_IRQHandler                                   CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+STM32G0_UART_Init                                 CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/uart.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/main.c.obj (symbol from plugin)
+SUB                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMath.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+SUBI                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMath.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+SUBM                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMath.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+SVC_Handler                                       CMakeFiles/WIA32G030.elf.dir/Core/Src/stm32g0xx_it.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+SysTick_Handler                                   CMakeFiles/WIA32G030.elf.dir/Core/Src/stm32g0xx_it.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+SystemClock_Config                                CMakeFiles/WIA32G030.elf.dir/Core/Src/main.c.obj (symbol from plugin)
+SystemCoreClock                                   CMakeFiles/WIA32G030.elf.dir/Core/Src/system_clock.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/system.c.obj (symbol from plugin)
+SystemCoreClockUpdate                             CMakeFiles/WIA32G030.elf.dir/Core/Src/system_clock.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/main.c.obj (symbol from plugin)
+SystemInit                                        CMakeFiles/WIA32G030.elf.dir/Core/Src/system_clock.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+TIM14_IRQHandler                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+TIM16_IRQHandler                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+TIM17_IRQHandler                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+TIM1_BRK_UP_TRG_COM_IRQHandler                    CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+TIM1_CC_IRQHandler                                CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+TIM3_IRQHandler                                   CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+UART_TX                                           CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualExtfn.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+UPDATE                                            CMakeFiles/WIA32G030.elf.dir/VM/src/Modes.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+USART1_IRQHandler                                 CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+USART2_IRQHandler                                 CMakeFiles/WIA32G030.elf.dir/Core/Src/stm32g0xx_it.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+Uart_RxBusy                                       CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/modbus.c.obj (symbol from plugin)
+Uart_RxByte                                       CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/uart.c.obj (symbol from plugin)
+Uart_RxError                                      CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/uart.c.obj (symbol from plugin)
+Uart_RxIrq                                        CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/uart.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/stm32g0xx_it.c.obj (symbol from plugin)
+Uart_Service                                      CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/vm_run.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/Modes.c.obj (symbol from plugin)
+Uart_Tick1ms                                      CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/vm_run.c.obj (symbol from plugin)
+VM_Run                                            CMakeFiles/WIA32G030.elf.dir/VM/src/vm_run.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/main.c.obj (symbol from plugin)
+VM_Tick1ms                                        CMakeFiles/WIA32G030.elf.dir/VM/src/vm_run.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/stm32g0xx_it.c.obj (symbol from plugin)
+WWDG_IRQHandler                                   CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+XOR                                               CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+XORI                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+XORM                                              CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+__aeabi_idiv                                        {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+                                                    AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+__aeabi_idiv0                                       {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+                                                    {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+                                                    {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+__aeabi_idivmod                                     {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+__aeabi_ldiv0                                       {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+__aeabi_uidiv                                       {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+                                                    AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+__aeabi_uidivmod                                    {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+                                                    AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+__divsi3                                            {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+__gnu_thumb1_case_shi                               {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_shi.o)
+                                                    AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+__gnu_thumb1_case_uhi                               {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_uhi.o)
+                                                    AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+__gnu_thumb1_case_uqi                               {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_uqi.o)
+                                                    AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+__udivsi3                                           {local}/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+_ebss                                               AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+_edata                                              AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+_estack                                             AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+_sbss                                               AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+_sdata                                              AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+_sidata                                             AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+buffer                                            CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualContext.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+cpu                                               CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/vm_run.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/rtc.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/modbus.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMov.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMath.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualJump.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualExtfn.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualContext.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/Modes.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+dec                                               CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/vm_run.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/rtc.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/modbus.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/io.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMov.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMath.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualJump.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualExtfn.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualContext.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/Modes.c.obj (symbol from plugin)
+frame_ready                                       CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/vm_run.c.obj (symbol from plugin)
+g_flash_addr                                      CMakeFiles/WIA32G030.elf.dir/VM/src/FlashInterface.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/flash.c.obj (symbol from plugin)
+g_flash_stage                                     CMakeFiles/WIA32G030.elf.dir/VM/src/FlashInterface.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/flash.c.obj (symbol from plugin)
+g_last_sr                                         CMakeFiles/WIA32G030.elf.dir/VM/src/FlashInterface.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/flash.c.obj (symbol from plugin)
+g_vector_table                                      AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+g_vm_verify_err                                   CMakeFiles/WIA32G030.elf.dir/VM/src/vm_verify.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+handle_modbus_rtu                                 CMakeFiles/WIA32G030.elf.dir/VM/src/modbus.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+indicate                                          CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/gpio.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/vm_run.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+initSystem                                        CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/main.c.obj (symbol from plugin)
+main                                              CMakeFiles/WIA32G030.elf.dir/Core/Src/main.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/startup.c.obj (symbol from plugin)
+mb_master_on_frame                                CMakeFiles/WIA32G030.elf.dir/VM/src/modbus.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+mb_master_tick                                    CMakeFiles/WIA32G030.elf.dir/VM/src/modbus.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+memcpy                                              AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/tinylibc.c.obj (symbol from plugin)
+memory                                            CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/modbus.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMov.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMath.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualExtfn.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualContext.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+memset                                              AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+                                                  CMakeFiles/WIA32G030.elf.dir/Core/Src/tinylibc.c.obj (symbol from plugin)
+prog_flush                                        CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+rx_errors                                         CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+rx_index                                          CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+rx_last_tick                                      CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+rx_len                                            CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+rx_prev_state                                     CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+rx_work                                           CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+uart_send_buf                                     CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/modbus.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualExtfn.c.obj (symbol from plugin)
+uart_send_byte                                    CMakeFiles/WIA32G030.elf.dir/Platform/STM32G030F6P6/uart.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualExtfn.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+vm_data_end                                       CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+vm_instruction                                    CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/vm_run.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/Modes.c.obj (symbol from plugin)
+vm_load_image                                     CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+vm_ram                                            CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+vm_ram_cap                                        CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+vm_ram_init                                       CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+vm_ram_required                                   CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+vm_ram_storage                                      AppData\Local\Temp\ccMXHHPt.ltrans0.ltrans.o
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+vm_ro_end                                         CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/vm_run.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualJump.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualContext.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/Modes.c.obj (symbol from plugin)
+vm_top                                            CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/modbus.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMov.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualMath.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualLoadStore.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualExtfn.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualContext.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/VirtualBinary.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/Modes.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/ConnectInterface.c.obj (symbol from plugin)
+vm_verify_image                                   CMakeFiles/WIA32G030.elf.dir/VM/src/vm_verify.c.obj (symbol from plugin)
+                                                  CMakeFiles/WIA32G030.elf.dir/VM/src/CPU.c.obj (symbol from plugin)
