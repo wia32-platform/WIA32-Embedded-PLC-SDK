@@ -1,5 +1,5 @@
 <img width="1599" height="850" alt="IDErng" src="https://github.com/user-attachments/assets/a3aa175a-0e67-4aba-a0da-a4a20048587d" />
-# WIA32 Embedded PLC SDK
+## WIA32 Embedded PLC SDK
 
 All-in-one Software Development Kit for the **WIA32 Embedded PLC Platform** targeting ultra-low-resource microcontrollers (such as **STM32G030F6P6** with 32 KB Flash and 8 KB RAM).
 
@@ -7,7 +7,7 @@ This repository bundles the desktop IDE, bytecode compiler, microcontroller runt
 
 ---
 
-## 📦 What's Included
+## What's Included
 
 * **`3osheet.jar` (3o|||sheet IDE)** — Lightweight cross-platform Java IDE for Ladder Logic (LD) programming, HMI screen design, and online variable monitoring/debugging.
 * **`asm-compiler.jar` (WIA32 Compiler)** — Compiles Ladder Logic, functions, and HMI definitions into compact bytecode for the WIA32 virtual machine.
@@ -16,7 +16,7 @@ This repository bundles the desktop IDE, bytecode compiler, microcontroller runt
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
 WIA32-Embedded-PLC-SDK/
@@ -34,7 +34,7 @@ WIA32-Embedded-PLC-SDK/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Flash the Microcontroller
 1. Connect your **STM32G030F6P6** board via ST-Link or UART bootloader.
@@ -54,7 +54,7 @@ java -jar 3osheet.jar
 
 ---
 
-## 🧩 Included Examples Overview
+## Included Examples Overview
 
 | Project File | OS Scheduler | Key Features Demonstrated |
 | :--- | :--- | :--- |
@@ -64,7 +64,7 @@ java -jar 3osheet.jar
 
 ---
 
-## 🔗 Related Repositories
+## Related Repositories
 
 * **[WIA32_PLC_G030F6P6](https://github.com)** — Microcontroller runtime & VM source code
 * **[3osheetIDE](https://github.com)** — IDE source code
@@ -72,6 +72,6 @@ java -jar 3osheet.jar
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** — see the [LICENSE](LICENSE) file for details.
