@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Project Name="WIA32F6P6_ModbusRtc_lite" Type="LD" Version="2">
+  <Description>Real-time clock + Modbus RTU master (Lite version). Uses GETB/SETB byte-offset access instead of division/multiplication.</Description>
+  <DataTypes><![CDATA[
+]]></DataTypes>
+  <Variables><![CDATA[clkT_Pack:dword;
+clkD_Pack:dword;
+setT_Pack:dword;
+setD_Pack:dword;
+mbo_Hour:word;
+mbo_Min:word;
+mbo_Sec:word;
+mbo_Year:word;
+mbo_Month:word;
+mbo_Day:word;
+mbs_Req:word;
+mbs_Year:word;
+mbs_Month:word;
+mbs_Day:word;
+mbs_Hour:word;
+mbs_Min:word;
+mbs_Sec:word;
+mbs_Result:word;
+UnixNow:dword;
+ClkStatus:dword;
+__ALIGN__ModbusRegister:word[64];
+__ALIGN__Register32:dword[16];
+TimeEvent:byte;
+InitShedule:byte;
+
+
+UnixNow=0;
+ClkStatus=0;
+
+clkT_Pack=0;
+clkD_Pack=0;
+setT_Pack=0;
+setD_Pack=0;
+mbo_Hour=0;
+mbo_Min=0;
+mbo_Sec=0;
+mbo_Year=0;
+mbo_Month=0;
+mbo_Day=0;
+mbs_Req=0;
+mbs_Year=0;
+mbs_Month=0;
+mbs_Day=0;
+mbs_Hour=0;
+mbs_Min=0;
+mbs_Sec=0;
+mbs_Result=0;
+__ALIGN__Register32[0]=134000;
+__ALIGN__Register32[1]=134015;
+myclk:CLK;
+shedul:SCH;
+Tuesday:SEND;
+Monday:SEND;
+tank:Tank;
+therm:Thermo;
+gauge:Gauge;
+]]></Variables>
+  <LibraryPath>Libs.xml</LibraryPath>
+  <Target>builtin:STM32G030F6P6</Target>
+  <OS Id="os.scan" Name="Scan">
+    <Param Name="SCAN_PERIOD_MS">0</Param>
+    <Param Name="SCAN_WDG_MSEC">500</Param>
+    <Param Name="STOP_ON_OVERRUN">0</Param>
+    <Param Name="CHECK_STACK">1</Param>
+  </OS>
+  <CompilerPath>/home/debian/wia32-asm-main/dist/asm-compiler.jar</CompilerPath>
+  <Tasks>
+    <Task Id="1" Name="Main" Type="LD">
+      <Variables><![CDATA[null
+Main:Task;
+
+Main:EndTask;
+
+realtime:SET_RTC;
+
+realtime:SET_RTC;
+
+UnixNow:MOV;
+
+UnixNow:MOV;
+
+UnixNow:MOV;
+
+setrtc.seconds:MOV;
+
+setrtc.seconds:MOV;
+
+setrtc.seconds:MOV;
+
+myclk:CLK;
+
+system.emodule_.AI_0:MOV;
+
+system.emodule_.AI_0:MOV;
+
+system.emodule_.AI0:MOV;
+
+system.emodule_.AI0:MOV;
+
+system.emodule_.AI0:MOV;
+
+null:MOV;
+
+system.emodule_.AI1:MOV;
+
+system.emodule_.AI2:MOV;
+
+system.emodule_.AI1:MOV;
+
+system.emodule_.AI1:MOV;
+
+system.emodule_.AI2:MOV;
+
+shedul:SCH;
+
+shedul:SCH;
+
+system.emodule_.DO_3:OTU;
+
+shedul:SCH;
+
+shedul:SCH;
+
+shedul:SCH;
+
+shedul:SCH;
+
+shedul:SCH;
+
+shedul:SCH;
+
+shedul:SCH;
+
+shedul:SCH;
+
+shedul:SCH;
+
+Q_V[3]:OTU;
+
+IA_V[2]:MOV;
+
+IA_V[1]:MOV;
+
+IA_V[0]:MOV;
+
+Q_V[0]:OTU;
+
+Q_V[1]:OTU;
+
+Q_V[2]:OTU;
+
+shedul:SCH;
+
+shedul:SCH;
+
+shedul:SCH;
+
+shedul:SCH;
+]]></Variables>
+      <Program><![CDATA[@SRG(); @INF(18,33aa33,"This test demonstrates working with the Real-Time Clock (RTC) and calendar."); @INF(16,aa33aa,"____CLK____"); @INF(14,888888,"myclk is a CLK structure used to configure and monitor the current date and time. To set the hardware clock:"); @INF(14,555555,"1.Select the myclk function block, right-click it, and open Vars"); @INF(14,555555,"2. In Online mode, write the desired values to the following fields: myclk.sYear, myclk.sMonth, myclk.sDay, myclk.sHour, myclk.sMinute, and myclk.sSecond."); @INF(14,555555,"3. Write 1 to the myclk.Set field to commit the time to the hardware RTC."); @INF(16,aa33aa,"___SCH___"); @INF(14,888888," shedul is an SCH-type structure used to create scheduled events based on time and days of the week. "); @INF(14,888888," To schedule an event, populate the following structure fields: days — day of the week in 1 << day bitmask format, where 1 is shifted by the day index "); @INF(14,888888,"e.g., Sunday = 1, Monday = 2, Tuesday = 4, Wednesday = 8, Thursday = 16, Friday = 32, Saturday = 64 "); @INF(14,888888,"on and off define the scheduler's active time window, where on is the activation time in hhmmss format (for example, writing 201500 specifies 20 hours, 15 minutes, and 0 seconds). "); @INF(14,888888,"The block output stays TRUE while the current time is between on and off (shedul.tOn and shedul.tOff of the structure instance)."); @RTU(UnixNow); @COMMENT("myclk - get\set data-time"); @CLK(myclk); @SCH(shedul,2,172300,172315); @CALL(TimeEvent,null,null,null); @VIEW(shedul.tOn); @VIEW(shedul.tOff); @ENRG(); @SRG(); @LDN(shedul.Q); @LOD(Q_V[2]); @RST(Q_V[2]); @NOP(); @ENRG(); @SRG(); @LDN(shedul.Q); @LOD(Q_V[3]); @RST(Q_V[3]); @NOP(); @ENRG(); @SRG(); @INF(14,888888,"MOV blocks transfer analog inputs IA_V[0..2] to Modbus holding registers. "); @INF(14,888888,"The __ALIGN__ prefix instructs the compiler to align the variable address in memory for external access. "); @MOV(IA_V[0]:R,__ALIGN__ModbusRegister[1]:W); @MOV(IA_V[1]:R,__ALIGN__ModbusRegister[2]:W); @MOV(IA_V[2]:R,__ALIGN__ModbusRegister[3]:W); @ENRG(); @SRG(); @IECTank(tank,IA_V[0]); @IECGauge(gauge,IA_V[1]); @IECThermo(therm,IA_V[2]); @NOP(); @ENRG(); @SRG(); @RTT(clkT_Pack); @RTD(clkD_Pack); @RTS(ClkStatus); @COMMENT("clkT_Pack. bytes: 0 | hour | min | sec |"); @ENRG(); @SRG(); @INF(14,888888,"RTT, RTD, and RTS read the packed time, packed date, and RTC status. GETB extracts byte 3 (seconds) from clkT_Pack, and MSKANY checks bit 0 (mask 1) to drive Q_V[1]. "); @GETB(clkT_Pack:R,3:W,mbo_Sec:W); @MSKANY(mbo_Sec:W,1:W); @OTU(Q_V[1]); @NOP(); @ENRG(); @SRG(); @NOP(); @ENRG(); @SRG(); @INF(14,888888,"Depending on the active day bitmask in shedul.days, MSKANY invokes either the Monday (mask 1) or Tuesday (mask 2) function via CALL. "); @FUNC(TimeEvent,null,null,null); @NOP(); @ENRG(); @SRG(); @MSKANY(shedul.days:B,1:W); @CALL(Monday,null,null,null); @ENRG(); @SRG(); @MSKANY(shedul.days:B,2:W); @CALL(Tuesday,null,null,null); @NOP(); @ENRG(); @SRG(); @RET(null); @NOP(); @ENRG(); @SRG(); @INF(14,888888,"Subroutines Monday and Tuesday set outputs Q_V[3] and Q_V[2] respectively, and send a notification message via SEND when called. "); @INF(14,ff3333,"_______________________________Monday________________________________"); @FUNC(Monday,null,null,null); @NOP(); @ENRG(); @SRG(); @OTU(Q_V[3]); @SEND(Monday,"%s Monday! "); @NOP(); @ENRG(); @SRG(); @RET(null); @NOP(); @ENRG(); @SRG(); @INF(14,ff3333,"_______________________________Thesday________________________________"); @FUNC(Tuesday,null,null,null); @NOP(); @ENRG(); @SRG(); @OTU(Q_V[2]); @SEND(Tuesday,"%s Thesday! "); @NOP(); @ENRG(); @SRG(); @RET(null); @NOP(); @ENRG(); ]]></Program>
+    </Task>
+    <Task Id="2" Name="HMI" Type="SCH">
+      <Program><![CDATA[@START(); @SRG();    @ENRG();  @END();]]></Program>
+      <lists/>
+    </Task>
+  </Tasks>
+  <DataMap>
+    <Hash>e82d5ff291230c13366bb8a1e9e7d0afaf402310c193faebacca298239cfafda</Hash>
+    <symbols>
+      <symbol address="0" name="schedmsg.Fault" size="160" type="byte"/>
+      <symbol address="170" name="system.IOA_phy" size="4" type="pointer"/>
+      <symbol address="174" name="system.INA_phy" size="4" type="pointer"/>
+      <symbol address="178" name="system.IOB_phy" size="4" type="pointer"/>
+      <symbol address="182" name="system.INB_phy" size="4" type="pointer"/>
+      <symbol address="214" name="UnixNow" size="4" type="dword"/>
+      <symbol address="218" name="ClkStatus" size="4" type="dword"/>
+      <symbol address="222" name="clkT_Pack" size="4" type="dword"/>
+      <symbol address="226" name="clkD_Pack" size="4" type="dword"/>
+      <symbol address="230" name="setT_Pack" size="4" type="dword"/>
+      <symbol address="234" name="setD_Pack" size="4" type="dword"/>
+      <symbol address="238" name="mbo_Hour" size="2" type="word"/>
+      <symbol address="240" name="mbo_Min" size="2" type="word"/>
+      <symbol address="242" name="mbo_Sec" size="2" type="word"/>
+      <symbol address="244" name="mbo_Year" size="2" type="word"/>
+      <symbol address="246" name="mbo_Month" size="2" type="word"/>
+      <symbol address="248" name="mbo_Day" size="2" type="word"/>
+      <symbol address="250" name="mbs_Req" size="2" type="word"/>
+      <symbol address="252" name="mbs_Year" size="2" type="word"/>
+      <symbol address="254" name="mbs_Month" size="2" type="word"/>
+      <symbol address="256" name="mbs_Day" size="2" type="word"/>
+      <symbol address="258" name="mbs_Hour" size="2" type="word"/>
+      <symbol address="260" name="mbs_Min" size="2" type="word"/>
+      <symbol address="262" name="mbs_Sec" size="2" type="word"/>
+      <symbol address="264" name="mbs_Result" size="2" type="word"/>
+      <symbol address="268" name="__ALIGN__Register32[0]" size="4" type="dword"/>
+      <symbol address="272" name="__ALIGN__Register32[1]" size="4" type="dword"/>
+      <symbol address="332" name="Monday.message" size="128" type="byte"/>
+      <symbol address="483" name="Tuesday.message" size="128" type="byte"/>
+      <symbol address="690" name="sched.FaultCode" size="4" type="dword"/>
+      <symbol address="694" name="sched.FaultTask" size="4" type="dword"/>
+      <symbol address="698" name="sched.FaultGot" size="4" type="dword"/>
+      <symbol address="702" name="sched.FaultExp" size="4" type="dword"/>
+      <symbol address="706" name="sched.FaultSP" size="4" type="dword"/>
+      <symbol address="710" name="sched.FaultFP" size="4" type="dword"/>
+      <symbol address="714" name="sched.KickPtr" size="4" type="dword"/>
+      <symbol address="206" name="system.AddrTime" size="4" type="dword"/>
+      <symbol address="662" name="sched.ScanStart" size="4" type="dword"/>
+      <symbol address="650" name="sched.TaskCount" size="4" type="dword"/>
+      <symbol address="654" name="sched.SysSP" size="4" type="dword"/>
+      <symbol address="718" name="sched.Kick" size="64" type="dword"/>
+      <symbol address="642" name="sched.Item" size="4" type="dword"/>
+      <symbol address="682" name="sched.Quiet" size="4" type="dword"/>
+      <symbol address="782" name="sched.tasks" size="32" type="pointer"/>
+      <symbol address="814" name="sched.period" size="32" type="dword"/>
+      <symbol address="646" name="sched.Idx" size="4" type="dword"/>
+      <symbol address="846" name="sched.lastrun" size="32" type="dword"/>
+      <symbol address="666" name="sched.ScanTime" size="4" type="dword"/>
+      <symbol address="670" name="sched.ScanMax" size="4" type="dword"/>
+      <symbol address="674" name="sched.ScanMin" size="4" type="dword"/>
+      <symbol address="658" name="sched.Scans" size="4" type="dword"/>
+      <symbol address="678" name="sched.Overrun" size="4" type="dword"/>
+      <symbol address="878" name="sched.n" size="36" type="dword"/>
+      <symbol address="986" name="sched.last" size="36" type="dword"/>
+      <symbol address="914" name="sched.gapmax" size="36" type="dword"/>
+      <symbol address="1022" name="sched.begin" size="36" type="dword"/>
+      <symbol address="950" name="sched.runmax" size="36" type="dword"/>
+      <symbol address="686" name="sched.StatStart" size="4" type="dword"/>
+      <symbol address="638" name="sched.ResetStat" size="2" type="word"/>
+      <symbol address="1058" name="I_V[0]" size="1" type="byte"/>
+      <symbol address="1059" name="I_V[1]" size="1" type="byte"/>
+      <symbol address="1060" name="I_V[2]" size="1" type="byte"/>
+      <symbol address="1122" name="IA_V[0]" size="4" type="dword"/>
+      <symbol address="1126" name="IA_V[1]" size="4" type="dword"/>
+      <symbol address="1130" name="IA_V[2]" size="4" type="dword"/>
+      <symbol address="1090" name="Q_V[0]" size="1" type="byte"/>
+      <symbol address="1091" name="Q_V[1]" size="1" type="byte"/>
+      <symbol address="1092" name="Q_V[2]" size="1" type="byte"/>
+      <symbol address="1093" name="Q_V[3]" size="1" type="byte"/>
+      <symbol address="1385" name="myclk.day" size="1" type="byte"/>
+      <symbol address="1384" name="myclk.month" size="1" type="byte"/>
+      <symbol address="1382" name="myclk.year" size="2" type="word"/>
+      <symbol address="1390" name="myclk.ymd" size="4" type="dword"/>
+      <symbol address="1386" name="myclk.wday" size="1" type="byte"/>
+      <symbol address="1389" name="myclk.second" size="1" type="byte"/>
+      <symbol address="1388" name="myclk.minute" size="1" type="byte"/>
+      <symbol address="1387" name="myclk.hour" size="1" type="byte"/>
+      <symbol address="1394" name="myclk.tod" size="4" type="dword"/>
+      <symbol address="1398" name="myclk.unix" size="4" type="dword"/>
+      <symbol address="1402" name="myclk.status" size="1" type="byte"/>
+      <symbol address="1404" name="myclk.init" size="1" type="byte"/>
+      <symbol address="1406" name="myclk.sYear" size="2" type="word"/>
+      <symbol address="1408" name="myclk.sMonth" size="1" type="byte"/>
+      <symbol address="1409" name="myclk.sDay" size="1" type="byte"/>
+      <symbol address="1410" name="myclk.sHour" size="1" type="byte"/>
+      <symbol address="1411" name="myclk.sMinute" size="1" type="byte"/>
+      <symbol address="1412" name="myclk.sSecond" size="1" type="byte"/>
+      <symbol address="1413" name="myclk.Set" size="1" type="byte"/>
+      <symbol address="1405" name="myclk.trig" size="1" type="byte"/>
+      <symbol address="1403" name="myclk.res" size="1" type="byte"/>
+      <symbol address="1439" name="shedul.init" size="1" type="byte"/>
+      <symbol address="1432" name="shedul.days" size="1" type="byte"/>
+      <symbol address="1414" name="shedul.tOn" size="4" type="dword"/>
+      <symbol address="1418" name="shedul.tOff" size="4" type="dword"/>
+      <symbol address="1430" name="shedul.__ALIGN__set" size="2" type="word"/>
+      <symbol address="1422" name="shedul.__ALIGN__settimeOn" size="4" type="dword"/>
+      <symbol address="1426" name="shedul.__ALIGN__settimeOff" size="4" type="dword"/>
+      <symbol address="1434" name="shedul.EvOn" size="1" type="byte"/>
+      <symbol address="1435" name="shedul.EvOff" size="1" type="byte"/>
+      <symbol address="1438" name="shedul.run" size="1" type="byte"/>
+      <symbol address="1437" name="shedul.qprev" size="1" type="byte"/>
+      <symbol address="1440" name="shedul.prev" size="4" type="dword"/>
+      <symbol address="1433" name="shedul.Q" size="1" type="byte"/>
+      <symbol address="1436" name="shedul.err" size="1" type="byte"/>
+      <symbol address="1254" name="__ALIGN__ModbusRegister[1]" size="2" type="word"/>
+      <symbol address="1256" name="__ALIGN__ModbusRegister[2]" size="2" type="word"/>
+      <symbol address="1258" name="__ALIGN__ModbusRegister[3]" size="2" type="word"/>
+      <symbol address="1444" name="tank.Tank_Level" size="1" type="byte"/>
+      <symbol address="1447" name="tank.Tank_Alarm" size="1" type="byte"/>
+      <symbol address="1451" name="gauge.Gauge_Value" size="1" type="byte"/>
+      <symbol address="1452" name="gauge.Gauge_Warn" size="1" type="byte"/>
+      <symbol address="1453" name="gauge.Gauge_Alarm" size="1" type="byte"/>
+      <symbol address="1448" name="therm.Thermo_Value" size="1" type="byte"/>
+      <symbol address="1449" name="therm.Thermo_Warn" size="1" type="byte"/>
+      <symbol address="1450" name="therm.Thermo_Alarm" size="1" type="byte"/>
+      <symbol address="460" name="Monday.trig" size="1" type="byte"/>
+      <symbol address="611" name="Tuesday.trig" size="1" type="byte"/>
+    </symbols>
+  </DataMap>
+</Project>

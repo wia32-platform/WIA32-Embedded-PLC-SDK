@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Project Name="Blink_TON" Type="LD" Version="2">
+  <Description/>
+  <DataTypes/>
+  <Variables><![CDATA[TimerOff:TON;
+TimerOn:TON;
+trig:TRG;
+counter:CTU;
+message:SEND;
+
+__ALIGN__MapRegister: word[8];
+modbusmessage:MODB_MST;
+ModbusIn:byte;
+]]></Variables>
+  <Target>builtin:STM32G030F6P6</Target>
+  <OS Id="os.scan" Name="Scan">
+    <Param Name="SCAN_PERIOD_MS">0</Param>
+    <Param Name="SCAN_WDG_MSEC">100</Param>
+    <Param Name="STOP_ON_OVERRUN">0</Param>
+    <Param Name="CHECK_STACK">1</Param>
+  </OS>
+  <CompilerPath>/home/debian/Downloads/asm-compiler.jar</CompilerPath>
+  <Tasks>
+    <Task Id="1" Name="Main" Type="LD">
+      <Variables/>
+      <Program><![CDATA[@START(); @SRG(); @INF(16,555555,"3o|||sheet IDE 2026"); @INF(16,dd66ff,"Program Description: Pulse Generator and Frequency Divider (Toggle Logic)"); @LDN(TimerOn.Dn); @TON(TimerOff,500); @ENRG(); @SRG(); @LOD(TimerOff.Dn); @TON(TimerOn,500); @ENRG(); @SRG(); @LDN(ModbusIn); @LOD(TimerOff.Dn); @LDN(TimerOn.Dn); @OTU(Q_V[0]); @ENRG(); @SRG(); @LDN(ModbusIn); @LOD(Q_V[0]); @TRG(trig); @OTU(Q_V[1]); @ENRG(); @SRG(); @INF(14,3333ff,"Monitor input zero and count pulses"); @LOD(I_V[0]); @CTU(counter,5); @ENRG(); @SRG(); @INF(14,aaaaaa,"While the counter has not reached its preset, each pulse on input (e.g., a button) triggers amessage from the analog inputs"); @LOD(I_V[0]); @LDN(counter.Q); @SEND(message,"%s ADC0: %d(IA_V[0]) ADC1: %d(IA_V[1]) ADC2: %d(IA_V[2]) \n "); @ENRG(); @SRG(); @INF(14,aaaaaa,"Create a register array with the __ALIGN__ prefix(from memory alignment) to write values(analog inputs,flags,variables) into."); @INF(14,aaaaaa,"Use address as the Modbus register map"); @MOV(IA_V[0]:R,__ALIGN__MapRegister[0]:W); @MOV(IA_V[1]:R,__ALIGN__MapRegister[1]:W); @MOV(IA_V[2]:R,__ALIGN__MapRegister[2]:W); @MOV(__ALIGN__MapRegister[3]:W,ModbusIn:B); @ENRG(); @SRG(); @INF(14,aaaaaa,"When the counter reaches its preset, transmit the register values to the host over Modbus"); @LOD(counter.Q); @MODB_MST(modbusmessage,8,__ALIGN__MapRegister[0],8); @ENRG(); @SRG(); @MODB_STAT(modbusmessage.Status); @ENRG(); @SRG(); @INF(14,aaaaaa,"Modbusin - a flag set by an external host via Modbus (the PLC works as both Master and Slave)"); @LOD(ModbusIn); @OTU(Q_V[2]); @ENRG(); @END(); ]]></Program>
+    </Task>
+  </Tasks>
+  <DataMap>
+    <Hash>c9a5a37072a9472fb0310d0c9ac1faf3c12c05ce5a3bb585b2cbd49221849cd4</Hash>
+    <symbols>
+      <symbol address="0" name="schedmsg.Fault" size="160" type="byte"/>
+      <symbol address="170" name="system.IOA_phy" size="4" type="pointer"/>
+      <symbol address="174" name="system.INA_phy" size="4" type="pointer"/>
+      <symbol address="178" name="system.IOB_phy" size="4" type="pointer"/>
+      <symbol address="182" name="system.INB_phy" size="4" type="pointer"/>
+      <symbol address="214" name="message.message" size="128" type="byte"/>
+      <symbol address="421" name="sched.FaultCode" size="4" type="dword"/>
+      <symbol address="425" name="sched.FaultTask" size="4" type="dword"/>
+      <symbol address="429" name="sched.FaultGot" size="4" type="dword"/>
+      <symbol address="433" name="sched.FaultExp" size="4" type="dword"/>
+      <symbol address="437" name="sched.FaultSP" size="4" type="dword"/>
+      <symbol address="441" name="sched.FaultFP" size="4" type="dword"/>
+      <symbol address="853" name="IA_V[0]" size="4" type="dword"/>
+      <symbol address="857" name="IA_V[1]" size="4" type="dword"/>
+      <symbol address="861" name="IA_V[2]" size="4" type="dword"/>
+      <symbol address="445" name="sched.KickPtr" size="4" type="dword"/>
+      <symbol address="206" name="system.AddrTime" size="4" type="dword"/>
+      <symbol address="393" name="sched.ScanStart" size="4" type="dword"/>
+      <symbol address="381" name="sched.TaskCount" size="4" type="dword"/>
+      <symbol address="385" name="sched.SysSP" size="4" type="dword"/>
+      <symbol address="449" name="sched.Kick" size="64" type="dword"/>
+      <symbol address="373" name="sched.Item" size="4" type="dword"/>
+      <symbol address="413" name="sched.Quiet" size="4" type="dword"/>
+      <symbol address="513" name="sched.tasks" size="32" type="pointer"/>
+      <symbol address="545" name="sched.period" size="32" type="dword"/>
+      <symbol address="377" name="sched.Idx" size="4" type="dword"/>
+      <symbol address="577" name="sched.lastrun" size="32" type="dword"/>
+      <symbol address="397" name="sched.ScanTime" size="4" type="dword"/>
+      <symbol address="401" name="sched.ScanMax" size="4" type="dword"/>
+      <symbol address="405" name="sched.ScanMin" size="4" type="dword"/>
+      <symbol address="389" name="sched.Scans" size="4" type="dword"/>
+      <symbol address="409" name="sched.Overrun" size="4" type="dword"/>
+      <symbol address="609" name="sched.n" size="36" type="dword"/>
+      <symbol address="717" name="sched.last" size="36" type="dword"/>
+      <symbol address="645" name="sched.gapmax" size="36" type="dword"/>
+      <symbol address="753" name="sched.begin" size="36" type="dword"/>
+      <symbol address="681" name="sched.runmax" size="36" type="dword"/>
+      <symbol address="417" name="sched.StatStart" size="4" type="dword"/>
+      <symbol address="369" name="sched.ResetStat" size="2" type="word"/>
+      <symbol address="789" name="I_V[0]" size="1" type="byte"/>
+      <symbol address="790" name="I_V[1]" size="1" type="byte"/>
+      <symbol address="791" name="I_V[2]" size="1" type="byte"/>
+      <symbol address="821" name="Q_V[0]" size="1" type="byte"/>
+      <symbol address="822" name="Q_V[1]" size="1" type="byte"/>
+      <symbol address="823" name="Q_V[2]" size="1" type="byte"/>
+      <symbol address="824" name="Q_V[3]" size="1" type="byte"/>
+      <symbol address="1008" name="TimerOn.Dn" size="1" type="byte"/>
+      <symbol address="981" name="TimerOff.En" size="1" type="byte"/>
+      <symbol address="994" name="TimerOff.Dn" size="1" type="byte"/>
+      <symbol address="982" name="TimerOff.Start" size="4" type="dword"/>
+      <symbol address="986" name="TimerOff.Period" size="4" type="dword"/>
+      <symbol address="990" name="TimerOff.CV" size="4" type="dword"/>
+      <symbol address="995" name="TimerOn.En" size="1" type="byte"/>
+      <symbol address="996" name="TimerOn.Start" size="4" type="dword"/>
+      <symbol address="1000" name="TimerOn.Period" size="4" type="dword"/>
+      <symbol address="1004" name="TimerOn.CV" size="4" type="dword"/>
+      <symbol address="1050" name="ModbusIn" size="1" type="byte"/>
+      <symbol address="1010" name="trig.trig" size="1" type="byte"/>
+      <symbol address="1011" name="trig.Q" size="1" type="byte"/>
+      <symbol address="1013" name="counter.PV" size="4" type="dword"/>
+      <symbol address="1012" name="counter.R" size="1" type="byte"/>
+      <symbol address="1018" name="counter.CV" size="4" type="dword"/>
+      <symbol address="1017" name="counter.Q" size="1" type="byte"/>
+      <symbol address="1022" name="counter.trig" size="1" type="byte"/>
+      <symbol address="342" name="message.trig" size="1" type="byte"/>
+      <symbol address="1024" name="__ALIGN__MapRegister[0]" size="2" type="word"/>
+      <symbol address="1026" name="__ALIGN__MapRegister[1]" size="2" type="word"/>
+      <symbol address="1028" name="__ALIGN__MapRegister[2]" size="2" type="word"/>
+      <symbol address="1030" name="__ALIGN__MapRegister[3]" size="2" type="word"/>
+      <symbol address="1043" name="modbusmessage.trig" size="1" type="byte"/>
+      <symbol address="1040" name="modbusmessage.Slave" size="1" type="byte"/>
+      <symbol address="1041" name="modbusmessage.Count" size="1" type="byte"/>
+      <symbol address="1044" name="modbusmessage.Register" size="2" type="word"/>
+      <symbol address="1042" name="modbusmessage.Result" size="1" type="byte"/>
+      <symbol address="1046" name="modbusmessage.Status" size="4" type="dword"/>
+    </symbols>
+  </DataMap>
+</Project>

@@ -1,0 +1,1112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Project Name="WIA32F6P6" Type="LD" Version="2">
+  <Description/>
+  <DataTypes><![CDATA[
+ WorkStructure typedef {
+
+  Start:byte;
+  auto8: byte;
+  man8: byte;
+  loc8: byte;
+  rem8: byte;
+  sim8: byte;
+  test8: byte;
+  maint8: byte;
+  serv8: byte;
+  cal8: byte;
+  init8: byte;
+  run8: byte;
+  stop8: byte;
+  idle8: byte;
+  hold8: byte;
+  paus8: byte;
+  step8: byte;
+  cycl8: byte;
+  mode8: byte;
+  mod16: byte;
+  mod32: byte;
+
+ on8: byte;
+  off8: byte;
+  opn8: byte;
+  opn9: byte;
+  cls8: byte;
+  opng8: byte;
+  clsg8: byte;
+  strt8: byte;
+  stpg8: byte;
+  rdy8: byte;
+  busy8: byte;
+  act8: byte;
+  pasv8: byte;
+  drv8: byte;
+  mtr8: byte;
+  vlv8: byte;
+  pmp8: byte;
+  fan8: byte;
+  htr8: byte;
+  clr8: byte;
+  sw8: byte;
+
+ alm8: byte;
+  alm16: byte;
+  alm32: byte;
+  alm64: byte;
+  flt8: byte;
+  flt16: byte;
+  flt32: byte;
+  flt64: byte;
+  warn8: byte;
+  wrn16: byte;
+  wrn32: byte;
+  wrn64: byte;
+  trip8: byte;
+  trp16: byte;
+  hh8: byte;
+  hi8: byte;
+  lo8: byte;
+  ll8: byte;
+  ovf8: byte;
+  udf8: byte;
+  ovl8: byte;
+  ovr8: byte;
+  brk8: byte;
+  sht8: byte;
+
+ ilck8: byte;
+  ilk16: byte;
+  ilk32: byte;
+  ilk64: byte;
+  perm8: byte;
+  prm16: byte;
+  prm32: byte;
+  prm64: byte;
+  enbl8: byte;
+  dsbl8: byte;
+  byp8: byte;
+  byp16: byte;
+  frc8: byte;
+  frc16: byte;
+  safe8: byte;
+  esd8: byte;
+
+cmd8: byte;
+  cmd16: byte;
+  cmd32: byte;
+  cmd64: byte;
+  ack8: byte;
+  ack16: byte;
+  rst8: byte;
+  rst16: byte;
+  trig8: byte;
+  sync8: byte;
+  link8: byte;
+  lnk16: byte;
+  comm8: byte;
+  comm9: byte;
+  tout8: byte;
+  diag8: byte;
+  dig16: byte;
+  pwr8: byte;
+  bat8: byte;
+  fus8: byte;
+  sens8: byte;
+result:byte;
+
+
+  err8: byte;
+  err16: byte;
+  err32: byte;
+  stat8: byte;
+  st16: byte;
+  mode8: byte;
+  cfg8: byte;
+  cfg16: byte;
+  flag8: byte;
+  flg16: byte;
+  mask8: byte;
+  msk16: byte;
+  crc8: byte;
+  crc16: byte;
+  len8: byte;
+  len16: byte;
+  cnt8: byte;
+  cnt16: byte;
+  idx8: byte;
+  ptr8: byte;
+  buf8: byte;
+  buf16: byte;
+  addr8: byte;
+  adr16: byte;
+  port8: byte;
+  pin8: byte;
+  pwm8: byte;
+  adc8: byte;
+  temp8: byte;
+  volt8: byte;
+
+}
+
+
+NetStructure typedef {
+  sys8: byte;
+  sys16: byte;
+  cpu8: byte;
+  cpu16: byte;
+  mem8: byte;
+  mem16: byte;
+  rom8: byte;
+  ram8: byte;
+  nvm8: byte;
+  eep8: byte;
+  clk8: byte;
+  clk16: byte;
+  tmr8: byte;
+  tmr16: byte;
+  tmr32: byte;
+  dly8: byte;
+  dly16: byte;
+  wdg8: byte;
+  rtc8: byte;
+  cyc8: byte;
+  bus8: byte;
+  bus16: byte;
+  can8: byte;
+  can16: byte;
+  eth8: byte;
+  eth16: byte;
+  tcp8: byte;
+  udp8: byte;
+  ser8: byte;
+  ser16: byte;
+  uart8: byte;
+  spi8: byte;
+  i2c8: byte;
+  mod8: byte;
+  mod16: byte;
+  slv8: byte;
+  mst8: byte;
+  nod8: byte;
+  nod16: byte;
+  net8: byte;
+  net16: byte;
+  pkt8: byte;
+  pkt16: byte;
+  rx8: byte;
+  rx16: byte;
+  tx8: byte;
+  tx16: byte;
+  ack32: byte;
+  nak8: byte;
+  nak16: byte;
+  syn8: byte;
+  fin8: byte;
+  rst32: byte;
+  chk8: byte;
+  chk16: byte;
+  par8: byte;
+  frm8: byte;
+  ovr8: byte;
+  und8: byte;
+  bsy8: byte;
+  idl8: byte;
+  eof8: byte;
+  sof8: byte;
+  ver8: byte;
+}
+
+IoStructure typedef {
+  ai8: byte;
+  ai16: byte;
+  ao8: byte;
+  ao16: byte;
+  di8: byte;
+  di16: byte;
+  di32: byte;
+  do8: byte;
+  do16: byte;
+  do32: byte;
+  ch8: byte;
+  ch16: byte;
+  val8: byte;
+  val16: byte;
+  raw8: byte;
+  raw16: byte;
+  eng8: byte;
+  eng16: byte;
+  scl8: byte;
+  scl16: byte;
+  min8: byte;
+  min16: byte;
+  max8: byte;
+  max16: byte;
+  lim8: byte;
+  lim16: byte;
+  sp8: byte;
+  sp16: byte;
+  pv8: byte;
+  pv16: byte;
+  cv8: byte;
+  cv16: byte;
+  pid8: byte;
+  pid16: byte;
+  kp8: byte;
+  ki8: byte;
+  kd8: byte;
+  db8: byte;
+  hys8: byte;
+  gain8: byte;
+  ofs8: byte;
+  flt8: byte;
+  avg8: byte;
+  sum8: byte;
+  dif8: byte;
+  prs8: byte;
+  prs16: byte;
+  flw8: byte;
+  flw16: byte;
+  lvl8: byte;
+  lvl16: byte;
+  spd8: byte;
+  spd16: byte;
+  trq8: byte;
+  trq16: byte;
+  cur8: byte;
+  cur16: byte;
+  frq8: byte;
+  frq16: byte;
+  pos8: byte;
+  pos16: byte;
+  vel8: byte;
+  acc8: byte;
+  aux8: byte;
+  aux16: byte;
+  ext8: byte;
+}
+
+ ]]></DataTypes>
+  <Variables><![CDATA[TF_Enable:byte;
+TF_Never:byte;
+TF_A:dword;
+TF_B:dword;
+TF_C:dword;
+TF_K1:dword;
+TF_K10:dword;
+TF_K100:dword;
+TF_K1000:dword;
+TF_Sentinel:dword;
+TF_E15:dword;
+TF_E38:dword;
+TF_E6:dword;
+TF_E1141:dword;
+TF_Cycles:dword;
+TF_Ticks:dword;
+TF_Expect:dword;
+TF_Ok1:byte;
+TF_Ok2:byte;
+TF_Ok3:byte;
+TF_Ok4:byte;
+TF_Ok5:byte;
+TF_Ok6:byte;
+TF_Ok7:byte;
+TF_AllOk:byte;
+TF_Fault:byte;
+F_Add3Res:dword;
+F_DblRes:dword;
+F_CalcRes:dword;
+F_Echo5O1:dword;
+F_Echo5O2:dword;
+F_Echo5O3:dword;
+F_Echo5O4:dword;
+F_Echo5O5:dword;
+F_Deep1Tmp:dword;
+F_Deep1Res:dword;
+F_Deep2Tmp:dword;
+F_Deep2Res:dword;
+F_Deep3Res:dword;
+
+TF_ResAdd3:dword;
+TF_ResDeep1:dword;
+TF_ResCalc:dword;
+TF_ResDbl:dword;
+TF_Out1:dword;
+TF_Out2:dword;
+TF_Out3:dword;
+TF_Out4:dword;
+TF_Out5:dword;
+
+
+
+
+
+
+TF_Enable=1;
+TF_Never=0;
+TF_A=7;
+TF_B=5;
+TF_C=3;
+TF_K1=1;
+TF_K10=10;
+TF_K100=100;
+TF_K1000=1000;
+TF_Sentinel=777;
+TF_E15=15;
+TF_E38=38;
+TF_E6=6;
+TF_E1141=1141;
+TF_Cycles=0;
+TF_Ticks=0;
+TF_Expect=0;
+TF_Ok1=0;
+TF_Ok2=0;
+TF_Ok3=0;
+TF_Ok4=0;
+TF_Ok5=0;
+TF_Ok6=0;
+TF_Ok7=0;
+TF_AllOk=0;
+TF_Fault=0; 
+
+
+
+
+
+
+
+
+
+
+ ProcessOk:byte;
+wst.Start=1;
+wst.comm8=1;
+wst.auto8=1;
+wst.rem8=1;
+wst.man8=0;
+wst.rdy8=1;
+wst.perm8=1;
+wst.enbl8=1;
+wst.alm8=1;
+wst.flt8=0;
+wst.pwr8=1;
+wst.sim8=1;
+wst.test8=1;
+wst.prm16=1;
+wst.link8=0;
+wst.comm9=0;
+wst.esd8=0;
+wst.loc8=1;
+wst.maint8=0;
+wst.prm32=0;
+wst.safe8=1;
+wst.mode8=1;
+wst.ilck8=0;
+wst.sync8=1;
+wst.run8=1;
+wst.on8=1;
+wst.off8=0;
+wst.cmd8=1;
+wst.strt8=1;
+wst.act8=1;
+wst.opn8=1;
+wst.opn9=1;
+wst.opng8=0;
+wst.cls8=0;
+wst.clsg8=0;
+wst.stpg8=0;
+wst.drv8=1;
+wst.stop8=0;
+wst.mtr8=1;
+wst.vlv8=1;
+wst.hold8=0;
+wst.pmp8=1;
+wst.fan8=1;
+wst.paus8=0;
+wst.htr8=1;
+wst.clr8=1;
+wst.sw8=1;
+wst.idle8=0;
+wst.step8=1;
+wst.cycl8=1;
+wst.busy8=0;
+wst.mod16=0;
+wst.mod32=1;
+wst.serv8=1;
+wst.cal8=1;
+wst.init8=1;
+wst.pasv8=1;
+wst.alm16=1;
+wst.prm64=1;
+wst.lnk16=1;
+wst.diag8=1;
+wst.dig16=1;
+wst.flt16=1;
+wst.sens8=1;
+wst.cmd16=1;
+wst.cmd32=1;
+wst.cmd64=1;
+wst.warn8=0;
+wst.ack8=1;
+wst.ack16=0;
+wst.trig8=1;
+wst.tout8=0;
+wst.bat8=1;
+wst.fus8=1;
+wst.byp8=1;
+wst.byp16=1;
+wst.alm32=0;
+wst.alm64=0;
+wst.frc8=1;
+wst.flt32=0;
+wst.frc16=1;
+wst.auto8=0;
+wst.flt64=0;
+wst.wrn16=0;
+wst.run8=1;
+wst.enbl8=1;
+wst.perm8=1;
+wst.link8=0;
+wst.pwr8=1;
+wst.cmd8=1;
+wst.wrn32=1;
+wst.ack8=1;
+wst.wrn64=0;
+wst.on8=1;
+wst.drv8=1;
+wst.trip8=0;
+wst.trp16=0;
+wst.mtr8=1;
+wst.vlv8=1;
+wst.pmp8=1;
+wst.sync8=1;
+wst.hh8=0;
+wst.diag8=1;
+wst.hi8=0;
+wst.lo8=0;
+wst.strt8=1;
+wst.ll8=0;
+wst.act8=1;
+wst.mode8=1;
+wst.byp16=0;
+wst.alm64=1;
+wst.mode8=0;
+wst.msk16=1;
+wst.crc16=1;
+wst.link8=1;
+wst.stat8=1;
+wst.ll8=1;
+wst.mode8=0;
+wst.auto8=1;
+wst.err8=1;
+wst.err16=1;
+wst.mask8=1;
+wst.len16=1;
+wst.opn8=0;
+wst.hi8=1;
+wst.sens8=0;
+wst.trp16=1;
+wst.rdy8=0;
+wst.flt32=1;
+wst.cnt16=1;
+wst.st16=1;
+wst.cfg8=1;
+wst.flag8=1;
+wst.idx8=1;
+wst.ptr8=1;
+wst.err32=1;
+net.sys8=1;
+net.sys16=0;
+wst.buf8=1;
+wst.cfg16=1;
+net.cpu8=1;
+net.cpu16=1;
+net.mem8=1;
+net.mem16=1;
+net.rom8=1;
+net.ram8=0;
+net.nvm8=1;
+net.eep8=1;
+net.clk8=1;
+net.clk16=1;
+net.tmr8=0;
+net.tmr16=0;
+net.tmr32=1;
+net.dly8=1;
+net.dly16=1;
+net.wdg8=0;
+net.rtc8=1;
+net.cyc8=1;
+net.bus8=1;
+net.bus16=0;
+net.can8=1;
+net.can16=1;
+net.eth8=1;
+net.eth16=1;
+net.tcp8=1;
+net.udp8=1;
+net.ser8=1;
+net.ser16=1;
+net.uart8=1;
+net.spi8=0;
+net.i2c8=1;
+net.mod8=1;
+net.mod16=0;
+net.slv8=1;
+net.mst8=1;
+net.nod8=0;
+net.nod16=0;
+net.net8=1;
+net.net16=0;
+net.pkt8=1;
+net.pkt16=1;
+net.rx8=1;
+net.rx16=0;
+net.tx8=0;
+net.tx16=1;
+net.ack32=1;
+net.nak8=0;
+net.nak16=1;
+net.syn8=0;
+net.fin8=1;
+net.rst32=0;
+net.chk8=1;
+net.chk16=1;
+net.par8=1;
+net.frm8=1;
+net.ovr8=1;
+net.und8=1;
+net.bsy8=0;
+net.idl8=1;
+net.eof8=1;
+net.sof8=1;
+net.ver8=1;
+I_V[7]=1;
+io.ai8=1;
+io.ai16=1;
+io.ao8=1;
+io.ao16=1;
+io.di8=1;
+io.di16=0;
+io.di32=1;
+io.do8=1;
+io.do16=0;
+io.do32=0;
+io.ch8=1;
+io.ch16=1;
+io.val8=1;
+io.val16=1;
+io.raw8=1;
+io.raw16=1;
+io.eng8=1;
+io.eng16=0;
+io.scl8=1;
+io.scl16=0;
+io.min8=1;
+io.min16=1;
+io.max8=1;
+io.max16=0;
+io.lim8=1;
+io.lim16=0;
+io.sp8=1;
+io.sp16=1;
+io.pv8=1;
+io.pv16=0;
+io.cv8=0;
+io.cv16=1;
+io.pid8=1;
+io.pid16=1;
+io.kp8=0;
+io.ki8=1;
+io.kd8=0;
+io.db8=1;
+io.hys8=1;
+io.gain8=1;
+io.ofs8=1;
+io.flt8=0;
+io.avg8=1;
+io.sum8=0;
+io.dif8=1;
+io.prs8=1;
+io.prs16=1;
+io.flw8=1;
+io.flw16=1;
+io.lvl8=1;
+io.lvl16=1;
+io.spd8=1;
+io.spd16=1;
+io.trq8=1;
+io.trq16=1;
+io.cur8=0;
+io.cur16=1;
+io.frq8=1;
+io.frq16=1;
+io.pos8=0;
+io.pos16=1;
+io.vel8=1;
+io.acc8=1;
+io.aux8=0;
+io.aux16=0;
+io.ext8=1;
+wst.result=1;
+StartSystem:byte;
+MathData:dword;
+StartTime:dword;
+EndTime:dword;
+
+
+EqualA:dword;
+EqualB:dword;
+EqualA=3000;
+EqualB=2000;
+
+Btn_Start:byte;
+Btn_Stop:byte;
+Btn_Reset:byte;
+PE_Bottle:byte;
+Lamp_Green:byte;
+Lamp_Red:byte;
+Mixer_Cmd:byte;
+Conv_Cmd:byte;
+System_Fault:byte;
+Step_1_Fill:byte;
+Step_2_Heat:byte;
+Step_3_Pour:byte;
+StartSystem=0;
+System_Fault=0;
+Step_1_Fill=0;
+Step_2_Heat=0;
+Step_3_Pour=0;
+wst: WorkStructure;
+net: NetStructure;
+io: IoStructure;
+CicleCount:dword; 
+]]></Variables>
+  <LibraryPath>Libs.xml</LibraryPath>
+  <Target>builtin:STM32G030F6P6</Target>
+  <OS Id="os.rtos" Name="RTOS">
+    <Param Name="CONTEXT_SWITCH_MSEC">2</Param>
+    <Param Name="IO_PERIOD_MS">5</Param>
+    <Param Name="STACK_SIZE">160</Param>
+    <Param Name="STOP_ON_MISS">0</Param>
+  </OS>
+  <CompilerPath>/home/debian/Downloads/asm-compiler.jar</CompilerPath>
+  <Tasks>
+    <Task Id="1" Name="Main" Type="LD">
+      <Variables><![CDATA[null
+system.emodule_.DI_1:LOD;
+
+system.emodule_.DI_0:LOD;
+
+wst.mod32:LOD;
+
+Main:Task;
+
+Main:EndTask;
+
+Main:Task;
+
+Main:Task;
+
+system.emodule_.DI_2:LOD;
+
+system.emodule_.DI_2:LOD;
+
+system.emodule_.DI_1:LOD;
+
+Main:Task;
+
+Q_V[0]:OTU;
+
+Q_V[1]:OTU;
+
+Q_V[2]:OTU;
+
+I_V[0]:LOD;
+
+I_V[2]:LOD;
+
+I_V[1]:LOD;
+]]></Variables>
+      <Program><![CDATA[@SRG(); @INF(14,888888," This example demonstrates the capabilities of the 3osheet graphics engine and automatic ladder rerouting."); @INF(14,888888," Insert blocks of any size and branches of any complexity to keep your diagrams clean and easy to read"); @INF(14,8888ff,"Test preemptive multitasking by selecting the RTOS scheduler in the compilation settings."); @INF(14,8888ff,"Main is a critical task with a 2 ms period and priority 1. "); @INF(14,8888ff,"BackgroundTask is a background task with a period of 0 and priority 3."); @INF(12,ff8888,"Rung 2 is closed according to the state of Input 1. Alternatively, you can manually close the circuit by setting the value to TRUE in the rung block using the selected block's menu."); @INF(12,ff8888,"Setting Input 0 to TRUE demonstrates a test of multi-level nested function calls, as well as passing parameters to functions."); @INF(14,ff8888,"The test is considered passed if the TF_AllOk variable becomes TRUE (enable Online Monitoring mode to visualize values)."); @Task(Main,2,1); @ENRG(); @SRG(); @LOD(wst.Start); @LOD(wst.comm8); @BST(); @LDN(wst.man8); @BST(); @LOD(wst.loc8); @LOD(wst.rem8); @LOD(wst.enbl8); @LDN(wst.alm8); @LDN(wst.flt8); @LOD(wst.pwr8); @NXB(); @LOD(wst.sim8); @BST(); @LOD(wst.test8); @LOD(wst.prm16); @LOD(wst.comm9); @LDN(wst.esd8); @NXB(); @LOD(wst.loc8); @LDN(wst.maint8); @LOD(I_V[1]); @LOD(wst.sync8); @BND(); @LOD(wst.run8); @LOD(wst.on8); @LDN(wst.off8); @NXB(); @LOD(wst.cmd8); @LOD(wst.strt8); @LOD(wst.act8); @BST(); @LOD(wst.opn8); @LOD(wst.opng8); @NXB(); @LDN(wst.cls8); @LOD(wst.clsg8); @BND(); @LDN(wst.stpg8); @LOD(wst.drv8); @BND(); @LDN(wst.stop8); @LOD(wst.mtr8); @LOD(wst.vlv8); @NXB(); @LOD(wst.fan8); @LDN(wst.paus8); @BST(); @LOD(wst.step8); @LOD(wst.cycl8); @BST(); @LDN(wst.busy8); @LOD(wst.mod16); @LOD(wst.mod32); @NXB(); @LOD(wst.pasv8); @LDN(wst.alm16); @LOD(wst.prm64); @LOD(wst.lnk16); @LOD(wst.diag8); @NXB(); @LOD(wst.dig16); @LDN(wst.flt16); @LOD(wst.sens8); @BND(); @LOD(wst.cmd16); @LOD(wst.cmd32); @NXB(); @LOD(wst.cmd64); @LDN(wst.warn8); @LOD(wst.ack8); @LOD(wst.ack16); @LOD(wst.trig8); @LDN(wst.tout8); @LOD(wst.bat8); @BND(); @LOD(wst.fus8); @LOD(wst.byp8); @BND(); @LDN(wst.byp16); @OTU(Q_V[0]); @ENRG(); @SRG(); @LOD(wst.safe8); @BST(); @LOD(wst.mod32); @LDN(wst.ilck8); @LOD(wst.cmd8); @LDN(wst.wrn32); @LOD(wst.pmp8); @NXB(); @LOD(wst.clr8); @BST(); @LOD(wst.sw8); @LDN(wst.err32); @LOD(wst.diag8); @NXB(); @LOD(wst.auto8); @LOD(wst.flt64); @LDN(wst.rdy8); @NXB(); @LOD(wst.wrn16); @LOD(wst.run8); @BND(); @LOD(wst.flt32); @LOD(wst.frc16); @NXB(); @LOD(wst.alm64); @LDN(wst.frc8); @LOD(wst.serv8); @LOD(wst.enbl8); @LOD(wst.perm8); @BND(); @LDN(wst.alm32); @LOD(wst.ack8); @BST(); @LOD(wst.safe8); @BST(); @LOD(wst.cal8); @LOD(wst.stat8); @LOD(wst.init8); @LDN(wst.htr8); @NXB(); @LOD(wst.link8); @BST(); @LOD(wst.pwr8); @LOD(wst.wrn64); @LOD(wst.on8); @LOD(wst.drv8); @NXB(); @LOD(wst.sync8); @LOD(wst.comm8); @LOD(wst.hh8); @LDN(wst.sens8); @LOD(wst.hi8); @NXB(); @LDN(wst.trip8); @LOD(wst.trp16); @LOD(wst.mtr8); @LOD(wst.lo8); @LDN(wst.opn8); @BND(); @LOD(wst.vlv8); @LOD(wst.pmp8); @BND(); @LOD(wst.st16); @LOD(wst.cfg8); @LOD(wst.cfg16); @LOD(wst.flag8); @NXB(); @LOD(wst.strt8); @LOD(wst.ll8); @BST(); @LOD(wst.act8); @LOD(wst.err8); @LOD(wst.err16); @LOD(wst.flg16); @LOD(wst.mask8); @NXB(); @LDN(wst.mode8); @LOD(wst.msk16); @LOD(wst.crc8); @LOD(wst.crc16); @LDN(wst.len8); @BND(); @LOD(wst.len16); @LDN(wst.cnt8); @LOD(wst.cnt16); @BND(); @LOD(wst.idx8); @LOD(wst.ptr8); @LOD(wst.buf8); @OTU(Q_V[1]); @ENRG(); @SRG(); @LOD(net.sys8); @LDN(net.sys16); @LOD(net.cpu8); @LOD(net.cpu16); @LOD(net.mem8); @BST(); @LOD(net.mem16); @BST(); @LOD(net.rom8); @LOD(net.ram8); @LOD(net.nvm8); @LOD(net.eep8); @LOD(net.clk8); @NXB(); @LOD(net.clk16); @LDN(net.tmr8); @LOD(net.tmr16); @LOD(net.tmr32); @BND(); @LOD(net.dly8); @BST(); @LOD(net.dly16); @LDN(net.wdg8); @LOD(net.rtc8); @NXB(); @LOD(net.cyc8); @LOD(net.bus8); @LDN(net.bus16); @NXB(); @LOD(net.can8); @LOD(net.can16); @LOD(net.eth8); @LOD(net.eth16); @BND(); @LOD(net.tcp8); @LOD(net.udp8); @NXB(); @LOD(net.ser8); @LOD(net.ser16); @LOD(net.uart8); @BST(); @LDN(net.spi8); @LOD(net.i2c8); @BST(); @LOD(net.mod8); @LOD(net.mod16); @LOD(net.slv8); @NXB(); @LOD(net.mst8); @LDN(net.nod8); @LOD(net.nod16); @BND(); @LOD(net.net8); @LDN(net.net16); @NXB(); @LOD(net.pkt8); @LOD(net.pkt16); @LOD(net.rx8); @LDN(net.rx16); @LOD(net.tx8); @LOD(net.tx16); @LOD(net.ack32); @LDN(net.nak8); @LOD(net.nak16); @BND(); @LDN(net.syn8); @LOD(net.fin8); @LDN(net.rst32); @BND(); @LOD(net.chk8); @LOD(net.chk16); @BST(); @LOD(net.par8); @LOD(net.frm8); @LOD(net.ovr8); @LOD(net.und8); @NXB(); @LDN(net.bsy8); @LOD(net.idl8); @LOD(net.eof8); @LOD(net.sof8); @BND(); @LOD(net.ver8); @OTU(Q_V[2]); @ENRG(); @SRG(); @LOD(I_V[0]); @OTU(TF_Enable); @ENRG(); @SRG(); @ADDI(TF_Cycles,1); @ENRG(); @SRG(); @MOV(TF_Ticks:R,TF_Expect:R); @ADDI(TF_Expect,1); @ENRG(); @SRG(); @LOD(TF_Enable); @CALL(F_Tick,null,null,null); @ENRG(); @SRG(); @LOD(TF_Never); @CALL(F_Tick,null,null,null); @ENRG(); @SRG(); @EQ(TF_Ticks:R,TF_Expect:R); @OTU(TF_Ok1); @ENRG(); @SRG(); @LOD(TF_Enable); @CALL(F_Add3,TF_A;TF_B;TF_C,null,TF_ResAdd3); @EQ(TF_ResAdd3:R,TF_E15:R); @OTU(TF_Ok2); @ENRG(); @SRG(); @MOV(TF_Sentinel:R,TF_ResAdd3:R); @ENRG(); @SRG(); @LOD(TF_Never); @CALL(F_Add3,TF_B;TF_C;TF_A,null,TF_ResAdd3); @ENRG(); @SRG(); @EQ(TF_ResAdd3:R,TF_Sentinel:R); @OTU(TF_Ok7); @ENRG(); @SRG(); @LOD(TF_Enable); @CALL(F_Echo5,TF_K1;TF_K10;TF_K100;TF_K1000;TF_A,TF_Out1;TF_Out2;TF_Out3;TF_Out4;TF_Out5,null); @EQ(TF_Out1:R,TF_K1:R); @EQ(TF_Out2:R,TF_K10:R); @EQ(TF_Out3:R,TF_K100:R); @EQ(TF_Out4:R,TF_K1000:R); @EQ(TF_Out5:R,TF_A:R); @OTU(TF_Ok3); @ENRG(); @SRG(); @LOD(TF_Enable); @CALL(F_Deep1,TF_A,null,TF_ResDeep1); @EQ(TF_ResDeep1:R,TF_E1141:R); @OTU(TF_Ok4); @ENRG(); @SRG(); @LOD(TF_Enable); @CALL(F_Calc,TF_A;TF_B,null,TF_ResCalc); @EQ(TF_ResCalc:R,TF_E38:R); @OTU(TF_Ok5); @ENRG(); @SRG(); @LOD(TF_Enable); @CALL(F_Dbl,TF_C,null,TF_ResDbl); @EQ(TF_ResDbl:R,TF_E6:R); @OTU(TF_Ok6); @ENRG(); @SRG(); @LOD(TF_Ok1); @LOD(TF_Ok2); @LOD(TF_Ok3); @LOD(TF_Ok4); @LOD(TF_Ok5); @LOD(TF_Ok6); @LOD(TF_Ok7); @OTU(TF_AllOk); @ENRG(); @SRG(); @LDN(TF_AllOk); @SET(TF_Fault); @ENRG(); @SRG(); @EndTask(Main); @ENRG(); @SRG(); @FUNC(F_Tick,null,null,null); @ADDI(TF_Ticks,1); @RET(null); @ENRG(); @SRG(); @FUNC(F_Add3,P1;P2;P3,null,Acc); @ADD(Acc:R,P1:R,P2:R); @ADD(Acc:R,Acc:R,P3:R); @RET(Acc:R); @ENRG(); @SRG(); @FUNC(F_Dbl,P,null,Acc); @ADD(Acc:R,P:R,P:R); @RET(Acc:R); @ENRG(); @SRG(); @FUNC(F_Echo5,E1;E2;E3;E4;E5,O1;O2;O3;O4;O5,null); @MOV(E1:R,O1:R); @MOV(E2:R,O2:R); @MOV(E3:R,O3:R); @MOV(E4:R,O4:R); @MOV(E5:R,O5:R); @RET(null); @ENRG(); @SRG(); @FUNC(F_Calc,X;Y,null,Sum;Res); @CALL(F_Add3,X;Y;X,null,Sum); @CALL(F_Dbl,Sum,null,Res); @RET(Res:R); @ENRG(); @SRG(); @FUNC(F_Deep3,P,null,Res); @ADD(Res:R,P:R,TF_K1000:R); @RET(Res:R); @ENRG(); @SRG(); @FUNC(F_Deep2,P,null,Tmp;SubRes); @ADD(Tmp:R,P:R,TF_K100:R); @CALL(F_Deep3,Tmp,null,SubRes); @ADD(SubRes:R,SubRes:R,P:R); @RET(SubRes:R); @ENRG(); @SRG(); @FUNC(F_Deep1,P,null,Tmp;SubRes); @ADD(Tmp:R,P:R,TF_K10:R); @CALL(F_Deep2,Tmp,null,SubRes); @ADD(SubRes:R,SubRes:R,P:R); @RET(SubRes:R); @ENRG(); ]]></Program>
+    </Task>
+    <Task Id="2" Name="BackgroundTask" Type="LD">
+      <Variables><![CDATA[null
+NewTask:EndTask;
+
+NewTask:Task;
+
+NewTask:Task;
+
+NewTask:Task;
+
+NewTask:Task;
+
+NewTask:Task;
+
+Q_V[3]:OTU;
+]]></Variables>
+      <Program><![CDATA[@START(); @SRG(); @Task(BackgroundTask,0,3); @ENRG(); @SRG(); @LOD(io.ai8); @LOD(io.ai16); @BST(); @LOD(io.ao8); @LOD(io.ao16); @BST(); @LOD(io.di8); @LOD(io.di16); @LOD(io.di32); @NXB(); @LOD(io.do8); @LOD(io.do16); @LDN(io.do32); @LOD(io.ch8); @LOD(io.ch16); @BND(); @LOD(io.val8); @LOD(io.val16); @LOD(io.raw8); @LOD(io.raw16); @NXB(); @LOD(io.eng8); @BST(); @LDN(io.eng16); @LOD(io.scl8); @LOD(io.scl16); @LOD(io.min8); @NXB(); @LOD(io.min16); @BST(); @LOD(io.max8); @LOD(I_V[2]); @NXB(); @LDN(io.lim8); @LDN(io.lim16); @BND(); @LOD(io.sp8); @LOD(io.sp16); @NXB(); @LOD(io.pv8); @LDN(io.pv16); @LOD(io.cv8); @LOD(io.cv16); @LOD(io.pid8); @BND(); @LOD(io.pid16); @LDN(io.kp8); @LOD(io.ki8); @BND(); @LDN(io.kd8); @LOD(io.db8); @BST(); @LOD(io.hys8); @BST(); @LOD(io.gain8); @LOD(io.ofs8); @LDN(io.flt8); @LOD(io.avg8); @NXB(); @LDN(io.sum8); @LOD(io.dif8); @LOD(io.prs8); @LOD(io.prs16); @BND(); @LOD(io.flw8); @LOD(io.flw16); @NXB(); @LOD(io.lvl8); @BST(); @LOD(io.lvl16); @LOD(io.spd8); @LOD(io.spd16); @LOD(io.trq8); @NXB(); @LOD(io.trq16); @LDN(io.cur8); @LOD(io.cur16); @LOD(io.frq8); @LOD(io.frq16); @LDN(io.pos8); @LOD(io.pos16); @BND(); @LOD(io.vel8); @LOD(io.acc8); @LDN(io.aux8); @BND(); @LDN(io.aux16); @LOD(io.ext8); @OTU(Q_V[3]); @ENRG(); @SRG(); @EndTask(BackgroundTask); @ENRG(); @END(); ]]></Program>
+    </Task>
+  </Tasks>
+  <DataMap>
+    <Hash>19538c633c56500a9330a574db68942fee25c091aba9007680ccf3dd35a25a61</Hash>
+    <symbols>
+      <symbol address="0" name="schedmsg.Fault" size="160" type="byte"/>
+      <symbol address="170" name="system.IOA_phy" size="4" type="pointer"/>
+      <symbol address="174" name="system.INA_phy" size="4" type="pointer"/>
+      <symbol address="178" name="system.IOB_phy" size="4" type="pointer"/>
+      <symbol address="182" name="system.INB_phy" size="4" type="pointer"/>
+      <symbol address="214" name="TF_Enable" size="1" type="byte"/>
+      <symbol address="215" name="TF_Never" size="1" type="byte"/>
+      <symbol address="216" name="TF_A" size="4" type="dword"/>
+      <symbol address="220" name="TF_B" size="4" type="dword"/>
+      <symbol address="224" name="TF_C" size="4" type="dword"/>
+      <symbol address="228" name="TF_K1" size="4" type="dword"/>
+      <symbol address="232" name="TF_K10" size="4" type="dword"/>
+      <symbol address="236" name="TF_K100" size="4" type="dword"/>
+      <symbol address="240" name="TF_K1000" size="4" type="dword"/>
+      <symbol address="244" name="TF_Sentinel" size="4" type="dword"/>
+      <symbol address="248" name="TF_E15" size="4" type="dword"/>
+      <symbol address="252" name="TF_E38" size="4" type="dword"/>
+      <symbol address="256" name="TF_E6" size="4" type="dword"/>
+      <symbol address="260" name="TF_E1141" size="4" type="dword"/>
+      <symbol address="264" name="TF_Cycles" size="4" type="dword"/>
+      <symbol address="268" name="TF_Ticks" size="4" type="dword"/>
+      <symbol address="272" name="TF_Expect" size="4" type="dword"/>
+      <symbol address="276" name="TF_Ok1" size="1" type="byte"/>
+      <symbol address="277" name="TF_Ok2" size="1" type="byte"/>
+      <symbol address="278" name="TF_Ok3" size="1" type="byte"/>
+      <symbol address="279" name="TF_Ok4" size="1" type="byte"/>
+      <symbol address="280" name="TF_Ok5" size="1" type="byte"/>
+      <symbol address="281" name="TF_Ok6" size="1" type="byte"/>
+      <symbol address="282" name="TF_Ok7" size="1" type="byte"/>
+      <symbol address="283" name="TF_AllOk" size="1" type="byte"/>
+      <symbol address="284" name="TF_Fault" size="1" type="byte"/>
+      <symbol address="285" name="wst.Start" size="1" type="byte"/>
+      <symbol address="379" name="wst.comm8" size="1" type="byte"/>
+      <symbol address="286" name="wst.auto8" size="1" type="byte"/>
+      <symbol address="289" name="wst.rem8" size="1" type="byte"/>
+      <symbol address="287" name="wst.man8" size="1" type="byte"/>
+      <symbol address="315" name="wst.rdy8" size="1" type="byte"/>
+      <symbol address="355" name="wst.perm8" size="1" type="byte"/>
+      <symbol address="359" name="wst.enbl8" size="1" type="byte"/>
+      <symbol address="327" name="wst.alm8" size="1" type="byte"/>
+      <symbol address="331" name="wst.flt8" size="1" type="byte"/>
+      <symbol address="384" name="wst.pwr8" size="1" type="byte"/>
+      <symbol address="290" name="wst.sim8" size="1" type="byte"/>
+      <symbol address="291" name="wst.test8" size="1" type="byte"/>
+      <symbol address="356" name="wst.prm16" size="1" type="byte"/>
+      <symbol address="377" name="wst.link8" size="1" type="byte"/>
+      <symbol address="380" name="wst.comm9" size="1" type="byte"/>
+      <symbol address="366" name="wst.esd8" size="1" type="byte"/>
+      <symbol address="288" name="wst.loc8" size="1" type="byte"/>
+      <symbol address="292" name="wst.maint8" size="1" type="byte"/>
+      <symbol address="357" name="wst.prm32" size="1" type="byte"/>
+      <symbol address="365" name="wst.safe8" size="1" type="byte"/>
+      <symbol address="303" name="wst.mode8" size="1" type="byte"/>
+      <symbol address="351" name="wst.ilck8" size="1" type="byte"/>
+      <symbol address="376" name="wst.sync8" size="1" type="byte"/>
+      <symbol address="296" name="wst.run8" size="1" type="byte"/>
+      <symbol address="306" name="wst.on8" size="1" type="byte"/>
+      <symbol address="307" name="wst.off8" size="1" type="byte"/>
+      <symbol address="367" name="wst.cmd8" size="1" type="byte"/>
+      <symbol address="313" name="wst.strt8" size="1" type="byte"/>
+      <symbol address="317" name="wst.act8" size="1" type="byte"/>
+      <symbol address="308" name="wst.opn8" size="1" type="byte"/>
+      <symbol address="309" name="wst.opn9" size="1" type="byte"/>
+      <symbol address="311" name="wst.opng8" size="1" type="byte"/>
+      <symbol address="310" name="wst.cls8" size="1" type="byte"/>
+      <symbol address="312" name="wst.clsg8" size="1" type="byte"/>
+      <symbol address="314" name="wst.stpg8" size="1" type="byte"/>
+      <symbol address="319" name="wst.drv8" size="1" type="byte"/>
+      <symbol address="297" name="wst.stop8" size="1" type="byte"/>
+      <symbol address="320" name="wst.mtr8" size="1" type="byte"/>
+      <symbol address="321" name="wst.vlv8" size="1" type="byte"/>
+      <symbol address="299" name="wst.hold8" size="1" type="byte"/>
+      <symbol address="322" name="wst.pmp8" size="1" type="byte"/>
+      <symbol address="323" name="wst.fan8" size="1" type="byte"/>
+      <symbol address="300" name="wst.paus8" size="1" type="byte"/>
+      <symbol address="324" name="wst.htr8" size="1" type="byte"/>
+      <symbol address="325" name="wst.clr8" size="1" type="byte"/>
+      <symbol address="326" name="wst.sw8" size="1" type="byte"/>
+      <symbol address="298" name="wst.idle8" size="1" type="byte"/>
+      <symbol address="301" name="wst.step8" size="1" type="byte"/>
+      <symbol address="302" name="wst.cycl8" size="1" type="byte"/>
+      <symbol address="316" name="wst.busy8" size="1" type="byte"/>
+      <symbol address="304" name="wst.mod16" size="1" type="byte"/>
+      <symbol address="305" name="wst.mod32" size="1" type="byte"/>
+      <symbol address="293" name="wst.serv8" size="1" type="byte"/>
+      <symbol address="294" name="wst.cal8" size="1" type="byte"/>
+      <symbol address="295" name="wst.init8" size="1" type="byte"/>
+      <symbol address="318" name="wst.pasv8" size="1" type="byte"/>
+      <symbol address="328" name="wst.alm16" size="1" type="byte"/>
+      <symbol address="358" name="wst.prm64" size="1" type="byte"/>
+      <symbol address="378" name="wst.lnk16" size="1" type="byte"/>
+      <symbol address="382" name="wst.diag8" size="1" type="byte"/>
+      <symbol address="383" name="wst.dig16" size="1" type="byte"/>
+      <symbol address="332" name="wst.flt16" size="1" type="byte"/>
+      <symbol address="387" name="wst.sens8" size="1" type="byte"/>
+      <symbol address="368" name="wst.cmd16" size="1" type="byte"/>
+      <symbol address="369" name="wst.cmd32" size="1" type="byte"/>
+      <symbol address="370" name="wst.cmd64" size="1" type="byte"/>
+      <symbol address="335" name="wst.warn8" size="1" type="byte"/>
+      <symbol address="371" name="wst.ack8" size="1" type="byte"/>
+      <symbol address="372" name="wst.ack16" size="1" type="byte"/>
+      <symbol address="375" name="wst.trig8" size="1" type="byte"/>
+      <symbol address="381" name="wst.tout8" size="1" type="byte"/>
+      <symbol address="385" name="wst.bat8" size="1" type="byte"/>
+      <symbol address="386" name="wst.fus8" size="1" type="byte"/>
+      <symbol address="361" name="wst.byp8" size="1" type="byte"/>
+      <symbol address="362" name="wst.byp16" size="1" type="byte"/>
+      <symbol address="329" name="wst.alm32" size="1" type="byte"/>
+      <symbol address="330" name="wst.alm64" size="1" type="byte"/>
+      <symbol address="363" name="wst.frc8" size="1" type="byte"/>
+      <symbol address="333" name="wst.flt32" size="1" type="byte"/>
+      <symbol address="364" name="wst.frc16" size="1" type="byte"/>
+      <symbol address="334" name="wst.flt64" size="1" type="byte"/>
+      <symbol address="336" name="wst.wrn16" size="1" type="byte"/>
+      <symbol address="337" name="wst.wrn32" size="1" type="byte"/>
+      <symbol address="338" name="wst.wrn64" size="1" type="byte"/>
+      <symbol address="339" name="wst.trip8" size="1" type="byte"/>
+      <symbol address="340" name="wst.trp16" size="1" type="byte"/>
+      <symbol address="341" name="wst.hh8" size="1" type="byte"/>
+      <symbol address="342" name="wst.hi8" size="1" type="byte"/>
+      <symbol address="343" name="wst.lo8" size="1" type="byte"/>
+      <symbol address="344" name="wst.ll8" size="1" type="byte"/>
+      <symbol address="400" name="wst.msk16" size="1" type="byte"/>
+      <symbol address="402" name="wst.crc16" size="1" type="byte"/>
+      <symbol address="392" name="wst.stat8" size="1" type="byte"/>
+      <symbol address="389" name="wst.err8" size="1" type="byte"/>
+      <symbol address="390" name="wst.err16" size="1" type="byte"/>
+      <symbol address="399" name="wst.mask8" size="1" type="byte"/>
+      <symbol address="404" name="wst.len16" size="1" type="byte"/>
+      <symbol address="406" name="wst.cnt16" size="1" type="byte"/>
+      <symbol address="393" name="wst.st16" size="1" type="byte"/>
+      <symbol address="395" name="wst.cfg8" size="1" type="byte"/>
+      <symbol address="397" name="wst.flag8" size="1" type="byte"/>
+      <symbol address="407" name="wst.idx8" size="1" type="byte"/>
+      <symbol address="408" name="wst.ptr8" size="1" type="byte"/>
+      <symbol address="391" name="wst.err32" size="1" type="byte"/>
+      <symbol address="419" name="net.sys8" size="1" type="byte"/>
+      <symbol address="420" name="net.sys16" size="1" type="byte"/>
+      <symbol address="409" name="wst.buf8" size="1" type="byte"/>
+      <symbol address="396" name="wst.cfg16" size="1" type="byte"/>
+      <symbol address="421" name="net.cpu8" size="1" type="byte"/>
+      <symbol address="422" name="net.cpu16" size="1" type="byte"/>
+      <symbol address="423" name="net.mem8" size="1" type="byte"/>
+      <symbol address="424" name="net.mem16" size="1" type="byte"/>
+      <symbol address="425" name="net.rom8" size="1" type="byte"/>
+      <symbol address="426" name="net.ram8" size="1" type="byte"/>
+      <symbol address="427" name="net.nvm8" size="1" type="byte"/>
+      <symbol address="428" name="net.eep8" size="1" type="byte"/>
+      <symbol address="429" name="net.clk8" size="1" type="byte"/>
+      <symbol address="430" name="net.clk16" size="1" type="byte"/>
+      <symbol address="431" name="net.tmr8" size="1" type="byte"/>
+      <symbol address="432" name="net.tmr16" size="1" type="byte"/>
+      <symbol address="433" name="net.tmr32" size="1" type="byte"/>
+      <symbol address="434" name="net.dly8" size="1" type="byte"/>
+      <symbol address="435" name="net.dly16" size="1" type="byte"/>
+      <symbol address="436" name="net.wdg8" size="1" type="byte"/>
+      <symbol address="437" name="net.rtc8" size="1" type="byte"/>
+      <symbol address="438" name="net.cyc8" size="1" type="byte"/>
+      <symbol address="439" name="net.bus8" size="1" type="byte"/>
+      <symbol address="440" name="net.bus16" size="1" type="byte"/>
+      <symbol address="441" name="net.can8" size="1" type="byte"/>
+      <symbol address="442" name="net.can16" size="1" type="byte"/>
+      <symbol address="443" name="net.eth8" size="1" type="byte"/>
+      <symbol address="444" name="net.eth16" size="1" type="byte"/>
+      <symbol address="445" name="net.tcp8" size="1" type="byte"/>
+      <symbol address="446" name="net.udp8" size="1" type="byte"/>
+      <symbol address="447" name="net.ser8" size="1" type="byte"/>
+      <symbol address="448" name="net.ser16" size="1" type="byte"/>
+      <symbol address="449" name="net.uart8" size="1" type="byte"/>
+      <symbol address="450" name="net.spi8" size="1" type="byte"/>
+      <symbol address="451" name="net.i2c8" size="1" type="byte"/>
+      <symbol address="452" name="net.mod8" size="1" type="byte"/>
+      <symbol address="453" name="net.mod16" size="1" type="byte"/>
+      <symbol address="454" name="net.slv8" size="1" type="byte"/>
+      <symbol address="455" name="net.mst8" size="1" type="byte"/>
+      <symbol address="456" name="net.nod8" size="1" type="byte"/>
+      <symbol address="457" name="net.nod16" size="1" type="byte"/>
+      <symbol address="458" name="net.net8" size="1" type="byte"/>
+      <symbol address="459" name="net.net16" size="1" type="byte"/>
+      <symbol address="460" name="net.pkt8" size="1" type="byte"/>
+      <symbol address="461" name="net.pkt16" size="1" type="byte"/>
+      <symbol address="462" name="net.rx8" size="1" type="byte"/>
+      <symbol address="463" name="net.rx16" size="1" type="byte"/>
+      <symbol address="464" name="net.tx8" size="1" type="byte"/>
+      <symbol address="465" name="net.tx16" size="1" type="byte"/>
+      <symbol address="466" name="net.ack32" size="1" type="byte"/>
+      <symbol address="467" name="net.nak8" size="1" type="byte"/>
+      <symbol address="468" name="net.nak16" size="1" type="byte"/>
+      <symbol address="469" name="net.syn8" size="1" type="byte"/>
+      <symbol address="470" name="net.fin8" size="1" type="byte"/>
+      <symbol address="471" name="net.rst32" size="1" type="byte"/>
+      <symbol address="472" name="net.chk8" size="1" type="byte"/>
+      <symbol address="473" name="net.chk16" size="1" type="byte"/>
+      <symbol address="474" name="net.par8" size="1" type="byte"/>
+      <symbol address="475" name="net.frm8" size="1" type="byte"/>
+      <symbol address="476" name="net.ovr8" size="1" type="byte"/>
+      <symbol address="477" name="net.und8" size="1" type="byte"/>
+      <symbol address="478" name="net.bsy8" size="1" type="byte"/>
+      <symbol address="479" name="net.idl8" size="1" type="byte"/>
+      <symbol address="480" name="net.eof8" size="1" type="byte"/>
+      <symbol address="481" name="net.sof8" size="1" type="byte"/>
+      <symbol address="482" name="net.ver8" size="1" type="byte"/>
+      <symbol address="490" name="I_V[7]" size="1" type="byte"/>
+      <symbol address="515" name="io.ai8" size="1" type="byte"/>
+      <symbol address="516" name="io.ai16" size="1" type="byte"/>
+      <symbol address="517" name="io.ao8" size="1" type="byte"/>
+      <symbol address="518" name="io.ao16" size="1" type="byte"/>
+      <symbol address="519" name="io.di8" size="1" type="byte"/>
+      <symbol address="520" name="io.di16" size="1" type="byte"/>
+      <symbol address="521" name="io.di32" size="1" type="byte"/>
+      <symbol address="522" name="io.do8" size="1" type="byte"/>
+      <symbol address="523" name="io.do16" size="1" type="byte"/>
+      <symbol address="524" name="io.do32" size="1" type="byte"/>
+      <symbol address="525" name="io.ch8" size="1" type="byte"/>
+      <symbol address="526" name="io.ch16" size="1" type="byte"/>
+      <symbol address="527" name="io.val8" size="1" type="byte"/>
+      <symbol address="528" name="io.val16" size="1" type="byte"/>
+      <symbol address="529" name="io.raw8" size="1" type="byte"/>
+      <symbol address="530" name="io.raw16" size="1" type="byte"/>
+      <symbol address="531" name="io.eng8" size="1" type="byte"/>
+      <symbol address="532" name="io.eng16" size="1" type="byte"/>
+      <symbol address="533" name="io.scl8" size="1" type="byte"/>
+      <symbol address="534" name="io.scl16" size="1" type="byte"/>
+      <symbol address="535" name="io.min8" size="1" type="byte"/>
+      <symbol address="536" name="io.min16" size="1" type="byte"/>
+      <symbol address="537" name="io.max8" size="1" type="byte"/>
+      <symbol address="538" name="io.max16" size="1" type="byte"/>
+      <symbol address="539" name="io.lim8" size="1" type="byte"/>
+      <symbol address="540" name="io.lim16" size="1" type="byte"/>
+      <symbol address="541" name="io.sp8" size="1" type="byte"/>
+      <symbol address="542" name="io.sp16" size="1" type="byte"/>
+      <symbol address="543" name="io.pv8" size="1" type="byte"/>
+      <symbol address="544" name="io.pv16" size="1" type="byte"/>
+      <symbol address="545" name="io.cv8" size="1" type="byte"/>
+      <symbol address="546" name="io.cv16" size="1" type="byte"/>
+      <symbol address="547" name="io.pid8" size="1" type="byte"/>
+      <symbol address="548" name="io.pid16" size="1" type="byte"/>
+      <symbol address="549" name="io.kp8" size="1" type="byte"/>
+      <symbol address="550" name="io.ki8" size="1" type="byte"/>
+      <symbol address="551" name="io.kd8" size="1" type="byte"/>
+      <symbol address="552" name="io.db8" size="1" type="byte"/>
+      <symbol address="553" name="io.hys8" size="1" type="byte"/>
+      <symbol address="554" name="io.gain8" size="1" type="byte"/>
+      <symbol address="555" name="io.ofs8" size="1" type="byte"/>
+      <symbol address="556" name="io.flt8" size="1" type="byte"/>
+      <symbol address="557" name="io.avg8" size="1" type="byte"/>
+      <symbol address="558" name="io.sum8" size="1" type="byte"/>
+      <symbol address="559" name="io.dif8" size="1" type="byte"/>
+      <symbol address="560" name="io.prs8" size="1" type="byte"/>
+      <symbol address="561" name="io.prs16" size="1" type="byte"/>
+      <symbol address="562" name="io.flw8" size="1" type="byte"/>
+      <symbol address="563" name="io.flw16" size="1" type="byte"/>
+      <symbol address="564" name="io.lvl8" size="1" type="byte"/>
+      <symbol address="565" name="io.lvl16" size="1" type="byte"/>
+      <symbol address="566" name="io.spd8" size="1" type="byte"/>
+      <symbol address="567" name="io.spd16" size="1" type="byte"/>
+      <symbol address="568" name="io.trq8" size="1" type="byte"/>
+      <symbol address="569" name="io.trq16" size="1" type="byte"/>
+      <symbol address="570" name="io.cur8" size="1" type="byte"/>
+      <symbol address="571" name="io.cur16" size="1" type="byte"/>
+      <symbol address="572" name="io.frq8" size="1" type="byte"/>
+      <symbol address="573" name="io.frq16" size="1" type="byte"/>
+      <symbol address="574" name="io.pos8" size="1" type="byte"/>
+      <symbol address="575" name="io.pos16" size="1" type="byte"/>
+      <symbol address="576" name="io.vel8" size="1" type="byte"/>
+      <symbol address="577" name="io.acc8" size="1" type="byte"/>
+      <symbol address="578" name="io.aux8" size="1" type="byte"/>
+      <symbol address="579" name="io.aux16" size="1" type="byte"/>
+      <symbol address="580" name="io.ext8" size="1" type="byte"/>
+      <symbol address="388" name="wst.result" size="1" type="byte"/>
+      <symbol address="581" name="EqualA" size="4" type="dword"/>
+      <symbol address="585" name="EqualB" size="4" type="dword"/>
+      <symbol address="589" name="StartSystem" size="1" type="byte"/>
+      <symbol address="590" name="System_Fault" size="1" type="byte"/>
+      <symbol address="591" name="Step_1_Fill" size="1" type="byte"/>
+      <symbol address="592" name="Step_2_Heat" size="1" type="byte"/>
+      <symbol address="593" name="Step_3_Pour" size="1" type="byte"/>
+      <symbol address="630" name="sched.FaultCode" size="4" type="dword"/>
+      <symbol address="634" name="sched.FaultTask" size="4" type="dword"/>
+      <symbol address="638" name="sched.FaultGot" size="4" type="dword"/>
+      <symbol address="642" name="sched.FaultExp" size="4" type="dword"/>
+      <symbol address="646" name="sched.FaultSP" size="4" type="dword"/>
+      <symbol address="650" name="sched.FaultFP" size="4" type="dword"/>
+      <symbol address="606" name="sched.CurrentContext" size="4" type="dword"/>
+      <symbol address="622" name="sched.Preempt" size="4" type="dword"/>
+      <symbol address="206" name="system.AddrTime" size="4" type="dword"/>
+      <symbol address="610" name="sched.TaskCount" size="4" type="dword"/>
+      <symbol address="602" name="sched.Item" size="4" type="dword"/>
+      <symbol address="614" name="sched.Quiet" size="4" type="dword"/>
+      <symbol address="658" name="sched.tasks" size="32" type="pointer"/>
+      <symbol address="850" name="sched.over" size="32" type="dword"/>
+      <symbol address="654" name="sched.Viol" size="4" type="dword"/>
+      <symbol address="690" name="sched.rot" size="32" type="dword"/>
+      <symbol address="722" name="sched.starts" size="32" type="dword"/>
+      <symbol address="754" name="sched.latmax" size="32" type="dword"/>
+      <symbol address="626" name="sched.Switch" size="4" type="dword"/>
+      <symbol address="882" name="sched.n" size="36" type="dword"/>
+      <symbol address="990" name="sched.last" size="36" type="dword"/>
+      <symbol address="918" name="sched.gapmax" size="36" type="dword"/>
+      <symbol address="1026" name="sched.begin" size="36" type="dword"/>
+      <symbol address="954" name="sched.runmax" size="36" type="dword"/>
+      <symbol address="618" name="sched.StatStart" size="4" type="dword"/>
+      <symbol address="598" name="sched.ResetStat" size="2" type="word"/>
+      <symbol address="483" name="I_V[0]" size="1" type="byte"/>
+      <symbol address="484" name="I_V[1]" size="1" type="byte"/>
+      <symbol address="485" name="I_V[2]" size="1" type="byte"/>
+      <symbol address="1094" name="IA_V[0]" size="4" type="dword"/>
+      <symbol address="1098" name="IA_V[1]" size="4" type="dword"/>
+      <symbol address="1102" name="IA_V[2]" size="4" type="dword"/>
+      <symbol address="1062" name="Q_V[0]" size="1" type="byte"/>
+      <symbol address="1063" name="Q_V[1]" size="1" type="byte"/>
+      <symbol address="1064" name="Q_V[2]" size="1" type="byte"/>
+      <symbol address="1065" name="Q_V[3]" size="1" type="byte"/>
+      <symbol address="786" name="sched.respmax" size="32" type="dword"/>
+      <symbol address="818" name="sched.miss" size="32" type="dword"/>
+      <symbol address="1447" name="schedEnd" size="4" type="dword"/>
+      <symbol address="398" name="wst.flg16" size="1" type="byte"/>
+      <symbol address="401" name="wst.crc8" size="1" type="byte"/>
+      <symbol address="403" name="wst.len8" size="1" type="byte"/>
+      <symbol address="405" name="wst.cnt8" size="1" type="byte"/>
+      <symbol address="1274" name="TF_ResAdd3" size="4" type="dword"/>
+      <symbol address="1290" name="TF_Out1" size="4" type="dword"/>
+      <symbol address="1294" name="TF_Out2" size="4" type="dword"/>
+      <symbol address="1298" name="TF_Out3" size="4" type="dword"/>
+      <symbol address="1302" name="TF_Out4" size="4" type="dword"/>
+      <symbol address="1306" name="TF_Out5" size="4" type="dword"/>
+      <symbol address="1278" name="TF_ResDeep1" size="4" type="dword"/>
+      <symbol address="1282" name="TF_ResCalc" size="4" type="dword"/>
+      <symbol address="1286" name="TF_ResDbl" size="4" type="dword"/>
+      <symbol address="1335" name="F_Add3P1" size="4" type="dword"/>
+      <symbol address="1339" name="F_Add3P2" size="4" type="dword"/>
+      <symbol address="1343" name="F_Add3P3" size="4" type="dword"/>
+      <symbol address="1347" name="F_Add3Acc" size="4" type="dword"/>
+      <symbol address="1351" name="F_DblP" size="4" type="dword"/>
+      <symbol address="1355" name="F_DblAcc" size="4" type="dword"/>
+      <symbol address="1359" name="F_Echo5E1" size="4" type="dword"/>
+      <symbol address="1363" name="F_Echo5E2" size="4" type="dword"/>
+      <symbol address="1367" name="F_Echo5E3" size="4" type="dword"/>
+      <symbol address="1371" name="F_Echo5E4" size="4" type="dword"/>
+      <symbol address="1375" name="F_Echo5E5" size="4" type="dword"/>
+      <symbol address="1234" name="F_Echo5O1" size="4" type="dword"/>
+      <symbol address="1238" name="F_Echo5O2" size="4" type="dword"/>
+      <symbol address="1242" name="F_Echo5O3" size="4" type="dword"/>
+      <symbol address="1246" name="F_Echo5O4" size="4" type="dword"/>
+      <symbol address="1250" name="F_Echo5O5" size="4" type="dword"/>
+      <symbol address="1399" name="F_CalcX" size="4" type="dword"/>
+      <symbol address="1403" name="F_CalcY" size="4" type="dword"/>
+      <symbol address="1407" name="F_CalcSum" size="4" type="dword"/>
+      <symbol address="1230" name="F_CalcRes" size="4" type="dword"/>
+      <symbol address="1415" name="F_Deep3P" size="4" type="dword"/>
+      <symbol address="1270" name="F_Deep3Res" size="4" type="dword"/>
+      <symbol address="1423" name="F_Deep2P" size="4" type="dword"/>
+      <symbol address="1262" name="F_Deep2Tmp" size="4" type="dword"/>
+      <symbol address="1431" name="F_Deep2SubRes" size="4" type="dword"/>
+      <symbol address="1435" name="F_Deep1P" size="4" type="dword"/>
+      <symbol address="1254" name="F_Deep1Tmp" size="4" type="dword"/>
+      <symbol address="1443" name="F_Deep1SubRes" size="4" type="dword"/>
+    </symbols>
+  </DataMap>
+</Project>

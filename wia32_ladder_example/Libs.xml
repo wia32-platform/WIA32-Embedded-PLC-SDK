@@ -1,0 +1,2474 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Model Memory="0" Name="MyLib" Version="1">
+  <LD>
+    <LD_Unit Name="Press" Group="BAR" Width="129" Height="122">
+      <InParameter>
+        <p>InData</p>
+      </InParameter>
+      <types>Gauge typedef
+{
+  Gauge_Value:byte; 
+  Gauge_Warn:byte; 
+  Gauge_Alarm:byte;
+  Gauge_Min:byte;
+  Gauge_Max:byte; 
+}</types>
+      <lists>
+        <Item Type="CIRCLE" color="#ffffff">
+          <Value/>
+          <xy x="7" y="21"/>
+          <dimension width="100" height="100"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="POLYGON" color="#9999ff">
+          <Value/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+          <polygon>
+            <point x="16" y="96"/>
+            <point x="57" y="71"/>
+            <point x="99" y="99"/>
+            <point x="91" y="109"/>
+            <point x="78" y="117"/>
+            <point x="63" y="121"/>
+            <point x="50" y="121"/>
+            <point x="40" y="119"/>
+            <point x="28" y="113"/>
+            <point x="20" y="105"/>
+            <point x="14" y="97"/>
+          </polygon>
+        </Item>
+        <Item Type="POLYGON" color="#ffff00">
+          <Value/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+          <polygon>
+            <point x="99" y="99"/>
+            <point x="103" y="93"/>
+            <point x="106" y="85"/>
+            <point x="108" y="77"/>
+            <point x="108" y="68"/>
+            <point x="106" y="58"/>
+            <point x="103" y="49"/>
+            <point x="100" y="43"/>
+            <point x="96" y="37"/>
+            <point x="90" y="32"/>
+            <point x="75" y="49"/>
+            <point x="78" y="52"/>
+            <point x="81" y="56"/>
+            <point x="83" y="60"/>
+            <point x="84" y="63"/>
+            <point x="85" y="67"/>
+            <point x="85" y="71"/>
+            <point x="85" y="74"/>
+            <point x="84" y="78"/>
+            <point x="83" y="82"/>
+            <point x="81" y="85"/>
+            <point x="80" y="86"/>
+          </polygon>
+        </Item>
+        <Item Type="CIRCLE" color="#999999">
+          <Value/>
+          <xy x="27" y="41"/>
+          <dimension width="60" height="60"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Style="rotate=(1000,4095,270,51,55,51,55,10,80 )" Type="LINE" color="#ff0000">
+          <Value>this</Value>
+          <xy x="57" y="71"/>
+          <x2y2 x="16" y="96"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+        </Item>
+        <Item Type="CIRCLE" color="#666666">
+          <Value/>
+          <xy x="6" y="20"/>
+          <dimension width="102" height="102"/>
+          <stroke Stroke="3"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Tag>Bar</Tag>
+          <xy x="47" y="89"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#6699ff">
+          <Tag>this</Tag>
+          <xy x="18" y="16"/>
+          <stroke Stroke="16"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Tag>0</Tag>
+          <xy x="0" y="98"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Tag>100</Tag>
+          <xy x="105" y="98"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#cccccc">
+          <Tag>50</Tag>
+          <xy x="50" y="53"/>
+          <stroke Stroke="14"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>Press</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>ANDM R0 this;</code>
+    </LD_Unit>
+    <LD_Unit Name="Boiler" Group="BLR" Width="146" Height="344">
+      <InParameter>
+        <p>Object</p>
+      </InParameter>
+      <types>Tank typedef
+{
+  Tank_Level:byte; 
+  Tank_Fill:byte;      
+  Tank_Warn:byte;      
+  Tank_Alarm:byte; 
+}</types>
+      <lists>
+        <Item Type="CIRCLE" color="#8c8c8c">
+          <Value/>
+          <xy x="5" y="23"/>
+          <dimension width="136" height="136"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#b2b2b2">
+          <Value/>
+          <xy x="20" y="28"/>
+          <dimension width="100" height="100"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#cccccc">
+          <Value/>
+          <xy x="20" y="28"/>
+          <dimension width="80" height="80"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#ffffff">
+          <Value/>
+          <xy x="35" y="33"/>
+          <dimension width="20" height="20"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#898989">
+          <Value/>
+          <xy x="5" y="208"/>
+          <dimension width="136" height="136"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#b2b2b2">
+          <Value/>
+          <xy x="20" y="238"/>
+          <dimension width="100" height="100"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#bfbfbf">
+          <Value/>
+          <xy x="20" y="258"/>
+          <dimension width="80" height="80"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#d8d8d8">
+          <Value/>
+          <xy x="30" y="308"/>
+          <dimension width="20" height="20"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#999999">
+          <Value/>
+          <xy x="6" y="86"/>
+          <dimension width="136" height="204"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#b2b2b2">
+          <Value/>
+          <xy x="21" y="86"/>
+          <dimension width="100" height="204"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#cccccc">
+          <Value/>
+          <xy x="21" y="86"/>
+          <dimension width="80" height="204"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="LINE" color="#f2f2f2">
+          <Value/>
+          <xy x="0" y="84"/>
+          <x2y2 x="146" y="84"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="6"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="0" y="87"/>
+          <x2y2 x="146" y="87"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="6"/>
+        </Item>
+        <Item Type="LINE" color="#f2f2f2">
+          <Value/>
+          <xy x="0" y="284"/>
+          <x2y2 x="146" y="284"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="6"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="0" y="287"/>
+          <x2y2 x="146" y="287"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="6"/>
+        </Item>
+        <Item Type="RECT" color="#ffffff">
+          <Value/>
+          <xy x="42" y="119"/>
+          <dimension width="35" height="127"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#000000">
+          <Value/>
+          <xy x="39" y="119"/>
+          <dimension width="35" height="124"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#666666">
+          <Value/>
+          <xy x="39" y="119"/>
+          <dimension width="35" height="25"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#003f7f">
+          <Value/>
+          <xy x="39" y="219"/>
+          <dimension width="35" height="25"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="78" y="219"/>
+          <x2y2 x="97" y="219"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="1"/>
+        </Item>
+        <Item Style="scale=(0,80,56,234,56,129)" Type="LINE" color="#66ffff">
+          <Value>this.Tank_Fill</Value>
+          <xy x="56" y="234"/>
+          <x2y2 x="56" y="129"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="20"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="78" y="169"/>
+          <x2y2 x="97" y="169"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="1"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="78" y="119"/>
+          <x2y2 x="97" y="119"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="1"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="78" y="194"/>
+          <x2y2 x="86" y="194"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="1"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="78" y="144"/>
+          <x2y2 x="86" y="144"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="1"/>
+        </Item>
+        <Item Type="TEXT" color="#ffffff">
+          <Tag>80</Tag>
+          <xy x="107" y="117"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#333333">
+          <Tag>80</Tag>
+          <xy x="106" y="117"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#ffffff">
+          <Tag>0</Tag>
+          <xy x="107" y="217"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#333333">
+          <Tag>0</Tag>
+          <xy x="106" y="217"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#ffffff">
+          <Tag>40</Tag>
+          <xy x="107" y="167"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#333333">
+          <Tag>40</Tag>
+          <xy x="106" y="167"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#6599ff">
+          <Tag>this</Tag>
+          <xy x="18" y="16"/>
+          <stroke Stroke="16"/>
+        </Item>
+        <Item Type="TEXT" color="#006666">
+          <Value>this.Tank_Fill</Value>
+          <xy x="23" y="311"/>
+          <stroke Stroke="18"/>
+        </Item>
+        <Item Type="POLYGON" color="#ffffff">
+          <Value/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+          <polygon>
+            <point x="39" y="140"/>
+            <point x="57" y="117"/>
+            <point x="75" y="140"/>
+          </polygon>
+        </Item>
+        <Item Style="onoff:#ff0000" Type="POLYGON" color="#ffff00">
+          <Value>this.Tank_Alarm</Value>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+          <polygon>
+            <point x="42" y="138"/>
+            <point x="57" y="119"/>
+            <point x="72" y="138"/>
+          </polygon>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Tag>!</Tag>
+          <xy x="55" y="135"/>
+          <stroke Stroke="16"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>Boiler</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>LDRI  R1       system.emodule_.AI0;
+DIVI  R1                         51;
+SDBI  R1             this.Tank_Fill;
+MOVI  R2                         70;
+MOVI  R3                          0;
+SDBI  R3            this.Tank_Alarm;
+JLEQ  R1  R2                      3;
+MOVI  R1                          1;
+SDBI  R1            this.Tank_Alarm;</code>
+    </LD_Unit>
+    <LD_Unit Name="Prt" Group="ddf" Width="227" Height="151">
+      <InParameter>
+        <p>Addprm</p>
+        <p>Src</p>
+      </InParameter>
+      <types>Pump typedef
+{
+  Pump_Cmd:byte; 
+  Pump_Run:byte; 
+  Pump_Speed:byte;
+  Pump_Fault:byte;
+}</types>
+      <lists>
+        <Item Type="RECT" color="#999999">
+          <Value/>
+          <xy x="3" y="35"/>
+          <dimension width="104" height="50"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#a5a5a5">
+          <Value/>
+          <xy x="8" y="40"/>
+          <dimension width="104" height="40"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#bfbfbf">
+          <Value/>
+          <xy x="13" y="50"/>
+          <dimension width="104" height="20"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#bfbfbf">
+          <Value/>
+          <xy x="51" y="25"/>
+          <dimension width="126" height="126"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#cccccc">
+          <Value/>
+          <xy x="76" y="55"/>
+          <dimension width="80" height="80"/>
+          <stroke Stroke="20"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#999999">
+          <Value/>
+          <xy x="91" y="70"/>
+          <dimension width="50" height="50"/>
+          <stroke Stroke="10"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#999999">
+          <Value/>
+          <xy x="118" y="70"/>
+          <dimension width="104" height="50"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#bfbfbf">
+          <Value/>
+          <xy x="103" y="75"/>
+          <dimension width="30" height="40"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#bfbfbf">
+          <Value/>
+          <xy x="118" y="75"/>
+          <dimension width="104" height="40"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#cccccc">
+          <Value/>
+          <xy x="118" y="85"/>
+          <dimension width="104" height="20"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#999999">
+          <Value/>
+          <xy x="215" y="60"/>
+          <dimension width="12" height="69"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#999999">
+          <Value/>
+          <xy x="0" y="25"/>
+          <dimension width="12" height="69"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#cccccc">
+          <Value/>
+          <xy x="220" y="60"/>
+          <dimension width="3" height="69"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="LINE" color="#ffffff">
+          <Value/>
+          <xy x="120" y="95"/>
+          <x2y2 x="213" y="95"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="5"/>
+        </Item>
+        <Item Type="LINE" color="#8c8c8c">
+          <Value/>
+          <xy x="120" y="74"/>
+          <x2y2 x="103" y="83"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="5"/>
+        </Item>
+        <Item Type="LINE" color="#8c8c8c">
+          <Value/>
+          <xy x="120" y="118"/>
+          <x2y2 x="103" y="109"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="5"/>
+        </Item>
+        <Item Type="POLYGON" color="#a5a5a5">
+          <Value/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+          <polygon>
+            <point x="118" y="85"/>
+            <point x="97" y="92"/>
+            <point x="97" y="101"/>
+            <point x="118" y="105"/>
+          </polygon>
+        </Item>
+        <Item Type="TEXT" color="#6666ff">
+          <Tag>this</Tag>
+          <xy x="81" y="20"/>
+          <stroke Stroke="20"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Value>this.Pump_Run</Value>
+          <xy x="81" y="55"/>
+          <stroke Stroke="20"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>Prt</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>LDRI  R1       argument1;
+DIVI  R1                         51;
+SDBI  R1             this.Pump_Run;
+MOVI  R2                         70;
+MOVI  R3                          0;
+SDBI  R3            this.Pump_Fault;
+JLEQ  R1  R2                      3;
+MOVI  R1                          1;
+SDBI  R1            this.Pump_Run;</code>
+    </LD_Unit>
+    <LD_Unit Name="TablA" Group="Gre" Width="337" Height="265">
+      <InParameter>
+        <p>Param</p>
+      </InParameter>
+      <lists>
+        <Item Type="RECT" color="#666666">
+          <Value/>
+          <xy x="0" y="1"/>
+          <dimension width="337" height="264"/>
+          <stroke Stroke="2"/>
+        </Item>
+        <Item Type="LINE" color="#000000">
+          <Value/>
+          <xy x="1" y="54"/>
+          <x2y2 x="337" y="54"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="1"/>
+        </Item>
+        <Item Type="LINE" color="#000000">
+          <Value/>
+          <xy x="0" y="105"/>
+          <x2y2 x="335" y="105"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="1"/>
+        </Item>
+        <Item Type="LINE" color="#000000">
+          <Value/>
+          <xy x="0" y="156"/>
+          <x2y2 x="334" y="156"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="1"/>
+        </Item>
+        <Item Type="LINE" color="#000000">
+          <Value/>
+          <xy x="177" y="0"/>
+          <x2y2 x="177" y="265"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="1"/>
+        </Item>
+        <Item Type="TEXT" color="#666666">
+          <Tag>SD_Y16</Tag>
+          <xy x="45" y="35"/>
+          <stroke Stroke="20"/>
+        </Item>
+        <Item Type="TEXT" color="#666666">
+          <Tag>SD_Y16</Tag>
+          <xy x="45" y="85"/>
+          <stroke Stroke="20"/>
+        </Item>
+        <Item Type="TEXT" color="#666666">
+          <Tag>SD_Y16</Tag>
+          <xy x="45" y="135"/>
+          <stroke Stroke="20"/>
+        </Item>
+        <Item Type="TEXT" color="#666666">
+          <Tag>SD_Y16</Tag>
+          <xy x="45" y="215"/>
+          <stroke Stroke="20"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>TablA</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>ANDI R0 this;</code>
+    </LD_Unit>
+    <LD_Unit Name="Valve" Group="Equip" Width="100" Height="90">
+      <InParameter>
+        <p>Valve</p>
+      </InParameter>
+      <types>Valve typedef
+{
+  Valve_Cmd:byte; 
+  Valve_Open:byte; 
+  Valve_Closed:byte; 
+  Valve_Fault:byte; 
+  Valve_Pos:byte; 
+}</types>
+      <lists>
+        <Item Type="RECT" color="#999999">
+          <Value/>
+          <xy x="0" y="40"/>
+          <dimension width="34" height="20"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#999999">
+          <Value/>
+          <xy x="66" y="40"/>
+          <dimension width="34" height="20"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#666666">
+          <Value/>
+          <xy x="0" y="34"/>
+          <dimension width="6" height="32"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#666666">
+          <Value/>
+          <xy x="94" y="34"/>
+          <dimension width="6" height="32"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="LINE" color="#bfbfbf">
+          <Value/>
+          <xy x="6" y="43"/>
+          <x2y2 x="34" y="43"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+        </Item>
+        <Item Type="LINE" color="#bfbfbf">
+          <Value/>
+          <xy x="66" y="43"/>
+          <x2y2 x="94" y="43"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+        </Item>
+        <Item Style="onoff:#33cc33" Type="POLYGON" color="#999999">
+          <Value>this.Valve_Open</Value>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+          <polygon>
+            <point x="30" y="26"/>
+            <point x="50" y="50"/>
+            <point x="30" y="74"/>
+          </polygon>
+        </Item>
+        <Item Style="onoff:#33cc33" Type="POLYGON" color="#999999">
+          <Value>this.Valve_Open</Value>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+          <polygon>
+            <point x="70" y="26"/>
+            <point x="50" y="50"/>
+            <point x="70" y="74"/>
+          </polygon>
+        </Item>
+        <Item Type="LINE" color="#bfbfbf">
+          <Value/>
+          <xy x="32" y="32"/>
+          <x2y2 x="46" y="48"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+        </Item>
+        <Item Type="LINE" color="#bfbfbf">
+          <Value/>
+          <xy x="68" y="32"/>
+          <x2y2 x="54" y="48"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+        </Item>
+        <Item Type="CIRCLE" color="#666666">
+          <Value/>
+          <xy x="44" y="44"/>
+          <dimension width="12" height="12"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="50" y="44"/>
+          <x2y2 x="50" y="22"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="4"/>
+        </Item>
+        <Item Type="RECT" color="#666666">
+          <Value/>
+          <xy x="34" y="14"/>
+          <dimension width="32" height="8"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#bfbfbf">
+          <Value/>
+          <xy x="36" y="16"/>
+          <dimension width="28" height="3"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="LINE" color="#cccccc">
+          <Value/>
+          <xy x="14" y="86"/>
+          <x2y2 x="86" y="86"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="6"/>
+        </Item>
+        <Item Style="scale=(0,100,14,86,86,86)" Type="LINE" color="#33cc33">
+          <Value>this.Valve_Pos</Value>
+          <xy x="14" y="86"/>
+          <x2y2 x="86" y="86"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="6"/>
+        </Item>
+        <Item Type="CIRCLE" color="#666666">
+          <Value/>
+          <xy x="79" y="1"/>
+          <dimension width="16" height="16"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Style="onoff:#ff0000" Type="CIRCLE" color="#999999">
+          <Value>this.Valve_Fault</Value>
+          <xy x="80" y="2"/>
+          <dimension width="14" height="14"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="TEXT" color="#6699ff">
+          <Tag>this</Tag>
+          <xy x="0" y="13"/>
+          <stroke Stroke="14"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>Valve</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>LDBI  R1          this.Valve_Cmd;
+MOVI  R2                    0;
+SDBI  R2          this.Valve_Pos;
+SDBI  R2          this.Valve_Open;
+MOVI  R3                    1;
+SDBI  R3        this.Valve_Closed;
+JLEQ  R1  R2                6;
+MOVI  R3                  100;
+SDBI  R3          this.Valve_Pos;
+MOVI  R3                    1;
+SDBI  R3          this.Valve_Open;
+SDBI  R2        this.Valve_Closed;</code>
+    </LD_Unit>
+    <LD_Unit Name="IECValve" Group="Equip" Width="119" Height="117">
+      <InParameter>
+        <p>Valve</p>
+      </InParameter>
+      <types>Valve typedef
+{
+  Valve_Cmd:byte; 
+  Valve_Open:byte; 
+  Valve_Closed:byte; 
+  Valve_Fault:byte; 
+  Valve_Pos:byte; 
+}</types>
+      <lists>
+        <Item Style=" Style=&quot;box&quot; " Type="RECT" color="#000000">
+          <Value/>
+          <xy x="0" y="17"/>
+          <dimension width="117" height="100"/>
+          <stroke Stroke="2"/>
+        </Item>
+        <Item Style=" Style=&quot;box&quot; " Type="RECT" color="#ffffff">
+          <Value/>
+          <xy x="2" y="15"/>
+          <dimension width="117" height="100"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="TEXT" color="#99ccff">
+          <Tag>this</Tag>
+          <xy x="0" y="14"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#003399">
+          <Tag>State</Tag>
+          <xy x="6" y="30"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Value>this.Valve_Open</Value>
+          <xy x="6" y="45"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#003399">
+          <Tag>Position</Tag>
+          <xy x="6" y="60"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Value>this.Valve_Pos</Value>
+          <xy x="6" y="75"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#003399">
+          <Tag>Fault</Tag>
+          <xy x="6" y="90"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Value>this.Valve_Fault</Value>
+          <xy x="6" y="105"/>
+          <stroke Stroke="14"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>Valve</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>LDBI  R1          this.Valve_Cmd;
+MOVI  R2                    0;
+SDBI  R2          this.Valve_Pos;
+SDBI  R2          this.Valve_Open;
+MOVI  R3                    1;
+SDBI  R3        this.Valve_Closed;
+JLEQ  R1  R2                6;
+MOVI  R3                  100;
+SDBI  R3          this.Valve_Pos;
+MOVI  R3                    1;
+SDBI  R3          this.Valve_Open;
+SDBI  R2        this.Valve_Closed;</code>
+    </LD_Unit>
+    <LD_Unit Name="Fan" Group="Equip" Width="110" Height="120">
+      <InParameter>
+        <p>Fan</p>
+      </InParameter>
+      <types>Fan typedef
+{
+  Fan_Cmd:byte; 
+  Fan_Run:byte; 
+  Fan_Speed:byte; 
+  Fan_Fault:byte; 
+}</types>
+      <lists>
+        <Item Type="CIRCLE" color="#999999">
+          <Value/>
+          <xy x="0" y="0"/>
+          <dimension width="100" height="100"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#bfbfbf">
+          <Value/>
+          <xy x="7" y="7"/>
+          <dimension width="86" height="86"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#cccccc">
+          <Value/>
+          <xy x="14" y="14"/>
+          <dimension width="72" height="72"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Style="onoff:#33cc33" Type="CIRCLE" color="#666666">
+          <Value>this.Fan_Run</Value>
+          <xy x="3" y="3"/>
+          <dimension width="94" height="94"/>
+          <stroke Stroke="4"/>
+        </Item>
+        <Item Style="rotate=(0,100,360,50,50,50,50,50,14)" Type="LINE" color="#666666">
+          <Value>this.Fan_Speed</Value>
+          <xy x="50" y="50"/>
+          <x2y2 x="50" y="14"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="9"/>
+        </Item>
+        <Item Style="rotate=(0,100,360,50,50,50,50,81,68)" Type="LINE" color="#666666">
+          <Value>this.Fan_Speed</Value>
+          <xy x="50" y="50"/>
+          <x2y2 x="81" y="68"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="9"/>
+        </Item>
+        <Item Style="rotate=(0,100,360,50,50,50,50,19,68)" Type="LINE" color="#666666">
+          <Value>this.Fan_Speed</Value>
+          <xy x="50" y="50"/>
+          <x2y2 x="19" y="68"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="9"/>
+        </Item>
+        <Item Type="CIRCLE" color="#666666">
+          <Value/>
+          <xy x="41" y="41"/>
+          <dimension width="18" height="18"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#bfbfbf">
+          <Value/>
+          <xy x="46" y="46"/>
+          <dimension width="8" height="8"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#666666">
+          <Value/>
+          <xy x="93" y="-1"/>
+          <dimension width="16" height="16"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Style="onoff:#ff0000" Type="CIRCLE" color="#999999">
+          <Value>this.Fan_Fault</Value>
+          <xy x="94" y="0"/>
+          <dimension width="14" height="14"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="TEXT" color="#6699ff">
+          <Tag>this</Tag>
+          <xy x="0" y="116"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Value>this.Fan_Speed</Value>
+          <xy x="62" y="116"/>
+          <stroke Stroke="14"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>Fan</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>LDBI  R1          this.Fan_Cmd;
+MOVI  R2                    0;
+SDBI  R2          this.Fan_Speed;
+SDBI  R2          this.Fan_Run;
+JLEQ  R1  R2                6;
+MOVI  R3                  100;
+SDBI  R3          this.Fan_Speed;
+MOVI  R3                    1;
+SDBI  R3          this.Fan_Run;</code>
+    </LD_Unit>
+    <LD_Unit Name="IECFan" Group="Equip" Width="119" Height="117">
+      <InParameter>
+        <p>Fan</p>
+      </InParameter>
+      <types>Fan typedef
+{
+  Fan_Cmd:byte; 
+  Fan_Run:byte; 
+  Fan_Speed:byte; 
+  Fan_Fault:byte; 
+}</types>
+      <lists>
+        <Item Type="RECT" color="#000000">
+          <Value/>
+          <xy x="0" y="17"/>
+          <dimension width="117" height="100"/>
+          <stroke Stroke="2"/>
+        </Item>
+        <Item Type="RECT" color="#ffffff">
+          <Value/>
+          <xy x="2" y="15"/>
+          <dimension width="117" height="100"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="TEXT" color="#99ccff">
+          <Tag>this</Tag>
+          <xy x="0" y="14"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#003399">
+          <Tag>State</Tag>
+          <xy x="6" y="30"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Value>this.Fan_Run</Value>
+          <xy x="6" y="45"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#003399">
+          <Tag>Speed</Tag>
+          <xy x="6" y="60"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Value>this.Fan_Speed</Value>
+          <xy x="6" y="75"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#003399">
+          <Tag>Fault</Tag>
+          <xy x="6" y="90"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Value>this.Fan_Fault</Value>
+          <xy x="6" y="105"/>
+          <stroke Stroke="14"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>IECFan</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>LDBI  R1          this.Fan_Cmd;
+MOVI  R2                    0;
+SDBI  R2          this.Fan_Speed;
+SDBI  R2          this.Fan_Run;
+JLEQ  R1  R2                6;
+MOVI  R3                  100;
+SDBI  R3          this.Fan_Speed;
+MOVI  R3                    1;
+SDBI  R3          this.Fan_Run;</code>
+    </LD_Unit>
+    <LD_Unit Name="Thermo" Group="Equip" Width="177" Height="172">
+      <InParameter>
+        <p>Sensor</p>
+      </InParameter>
+      <types>Thermo typedef
+{
+  Thermo_Value:byte; 
+  Thermo_Warn:byte; 
+  Thermo_Alarm:byte; 
+}</types>
+      <lists>
+        <Item Type="RECT" color="#666666">
+          <Value/>
+          <xy x="22" y="14"/>
+          <dimension width="24" height="118"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#ffffff">
+          <Value/>
+          <xy x="25" y="17"/>
+          <dimension width="18" height="112"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#666666">
+          <Value/>
+          <xy x="13" y="113"/>
+          <dimension width="42" height="42"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#ff3333">
+          <Value/>
+          <xy x="16" y="116"/>
+          <dimension width="36" height="36"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Style="scale=(0,100,34,134,34,28)" Type="LINE" color="#ff3333">
+          <Value>this.Thermo_Value</Value>
+          <xy x="34" y="134"/>
+          <x2y2 x="34" y="28"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="8"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="46" y="134"/>
+          <x2y2 x="54" y="134"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="1"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="46" y="108"/>
+          <x2y2 x="54" y="108"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="1"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="46" y="81"/>
+          <x2y2 x="54" y="81"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="1"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="46" y="55"/>
+          <x2y2 x="54" y="55"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="1"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="46" y="28"/>
+          <x2y2 x="54" y="28"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="1"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Tag>100</Tag>
+          <xy x="57" y="32"/>
+          <stroke Stroke="10"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Tag>50</Tag>
+          <xy x="57" y="85"/>
+          <stroke Stroke="10"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Tag>0</Tag>
+          <xy x="57" y="138"/>
+          <stroke Stroke="10"/>
+        </Item>
+        <Item Style="onoff:#ffcc00" Type="CIRCLE" color="#999999">
+          <Value>this.Thermo_Warn</Value>
+          <xy x="3" y="0"/>
+          <dimension width="12" height="12"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Style="onoff:#ff0000" Type="CIRCLE" color="#999999">
+          <Value>this.Thermo_Alarm</Value>
+          <xy x="19" y="0"/>
+          <dimension width="12" height="12"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="TEXT" color="#6699ff">
+          <Tag>this</Tag>
+          <xy x="0" y="172"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Value>this.Thermo_Value</Value>
+          <xy x="58" y="155"/>
+          <stroke Stroke="14"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>Thermo</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>LDRI  R1       system.emodule_.AI1;
+DIVI  R1                       41;
+SDBI  R1         this.Thermo_Value;
+MOVI  R2                       70;
+MOVI  R3                        0;
+SDBI  R3          this.Thermo_Warn;
+SDBI  R3         this.Thermo_Alarm;
+JLEQ  R1  R2                    7;
+MOVI  R3                        1;
+SDBI  R3          this.Thermo_Warn;
+MOVI  R2                       90;
+JLEQ  R1  R2                    3;
+MOVI  R3                        1;
+SDBI  R3         this.Thermo_Alarm;</code>
+    </LD_Unit>
+    <LD_Unit Name="LampG" Group="Equip" Width="54" Height="84">
+      <InParameter>
+        <p>Lamp</p>
+      </InParameter>
+      <lists>
+        <Item Type="RECT" color="#999999">
+          <Value/>
+          <xy x="8" y="48"/>
+          <dimension width="44" height="12"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#666666">
+          <Value/>
+          <xy x="14" y="60"/>
+          <dimension width="32" height="6"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#666666">
+          <Value/>
+          <xy x="6" y="0"/>
+          <dimension width="48" height="48"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Style="onoff:#33ff33" Type="CIRCLE" color="#2e6b2e">
+          <Value>this</Value>
+          <xy x="10" y="4"/>
+          <dimension width="40" height="40"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#ffffff">
+          <Value/>
+          <xy x="18" y="10"/>
+          <dimension width="10" height="10"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="TEXT" color="#6699ff">
+          <Tag>this</Tag>
+          <xy x="0" y="84"/>
+          <stroke Stroke="14"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>LampG</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>ANDM R0 this;</code>
+    </LD_Unit>
+    <LD_Unit Name="LampR" Group="Equip" Width="54" Height="84">
+      <InParameter>
+        <p>Lamp</p>
+      </InParameter>
+      <lists>
+        <Item Type="RECT" color="#999999">
+          <Value/>
+          <xy x="8" y="48"/>
+          <dimension width="44" height="12"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#666666">
+          <Value/>
+          <xy x="14" y="60"/>
+          <dimension width="32" height="6"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#666666">
+          <Value/>
+          <xy x="6" y="0"/>
+          <dimension width="48" height="48"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Style="onoff:#ff3030" Type="CIRCLE" color="#7a2020">
+          <Value>this</Value>
+          <xy x="10" y="4"/>
+          <dimension width="40" height="40"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#ffffff">
+          <Value/>
+          <xy x="18" y="10"/>
+          <dimension width="10" height="10"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="TEXT" color="#6699ff">
+          <Tag>this</Tag>
+          <xy x="0" y="84"/>
+          <stroke Stroke="14"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>LampR</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>ANDM R0 this;</code>
+    </LD_Unit>
+    <LD_Unit Name="Heater" Group="Equip" Width="120" Height="104">
+      <InParameter>
+        <p>Heater</p>
+      </InParameter>
+      <types>Heater typedef
+{
+  Heater_Cmd:byte; 
+  Heater_On:byte; 
+  Heater_Power:byte; 
+  Heater_Fault:byte; 
+}</types>
+      <lists>
+        <Item Type="RECT" color="#999999">
+          <Value/>
+          <xy x="2" y="16"/>
+          <dimension width="116" height="70"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#cccccc">
+          <Value/>
+          <xy x="8" y="22"/>
+          <dimension width="104" height="58"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#bfbfbf">
+          <Value/>
+          <xy x="8" y="22"/>
+          <dimension width="104" height="5"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Style="onoff:#ff6600" Type="LINE" color="#666666">
+          <Value>this.Heater_On</Value>
+          <xy x="18" y="68"/>
+          <x2y2 x="34" y="34"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="4"/>
+        </Item>
+        <Item Style="onoff:#ff6600" Type="LINE" color="#666666">
+          <Value>this.Heater_On</Value>
+          <xy x="34" y="34"/>
+          <x2y2 x="50" y="68"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="4"/>
+        </Item>
+        <Item Style="onoff:#ff6600" Type="LINE" color="#666666">
+          <Value>this.Heater_On</Value>
+          <xy x="50" y="68"/>
+          <x2y2 x="66" y="34"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="4"/>
+        </Item>
+        <Item Style="onoff:#ff6600" Type="LINE" color="#666666">
+          <Value>this.Heater_On</Value>
+          <xy x="66" y="34"/>
+          <x2y2 x="82" y="68"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="4"/>
+        </Item>
+        <Item Style="onoff:#ff6600" Type="LINE" color="#666666">
+          <Value>this.Heater_On</Value>
+          <xy x="82" y="68"/>
+          <x2y2 x="98" y="34"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="4"/>
+        </Item>
+        <Item Type="RECT" color="#666666">
+          <Value/>
+          <xy x="14" y="86"/>
+          <dimension width="16" height="6"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#666666">
+          <Value/>
+          <xy x="90" y="86"/>
+          <dimension width="16" height="6"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="LINE" color="#cccccc">
+          <Value/>
+          <xy x="10" y="99"/>
+          <x2y2 x="110" y="99"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="6"/>
+        </Item>
+        <Item Style="scale=(0,100,10,99,110,99)" Type="LINE" color="#ff9900">
+          <Value>this.Heater_Power</Value>
+          <xy x="10" y="99"/>
+          <x2y2 x="110" y="99"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="6"/>
+        </Item>
+        <Item Type="CIRCLE" color="#666666">
+          <Value/>
+          <xy x="103" y="-1"/>
+          <dimension width="16" height="16"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Style="onoff:#ff0000" Type="CIRCLE" color="#999999">
+          <Value>this.Heater_Fault</Value>
+          <xy x="104" y="0"/>
+          <dimension width="14" height="14"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="TEXT" color="#6699ff">
+          <Tag>this</Tag>
+          <xy x="0" y="13"/>
+          <stroke Stroke="14"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>Heater</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>LDBI  R1          this.Heater_Cmd;
+MOVI  R2                    0;
+SDBI  R2          this.Heater_Power;
+SDBI  R2          this.Heater_On;
+JLEQ  R1  R2                6;
+MOVI  R3                  100;
+SDBI  R3          this.Heater_Power;
+MOVI  R3                    1;
+SDBI  R3          this.Heater_On;</code>
+    </LD_Unit>
+    <LD_Unit Name="IECHeater" Group="Equip" Width="122" Height="120">
+      <InParameter>
+        <p>Heater</p>
+      </InParameter>
+      <types>Heater typedef
+{
+  Heater_Cmd:byte; 
+  Heater_On:byte; 
+  Heater_Power:byte; 
+  Heater_Fault:byte; 
+}</types>
+      <lists>
+        <Item Style=" Style=&quot;box&quot; " Type="RECT" color="#000000">
+          <Value/>
+          <xy x="0" y="20"/>
+          <dimension width="120" height="100"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Style=" Style=&quot;box&quot; " Type="RECT" color="#ffe5cc">
+          <Value/>
+          <xy x="2" y="18"/>
+          <dimension width="120" height="100"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="TEXT" color="#9999ff">
+          <Tag>this</Tag>
+          <xy x="1" y="14"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#666666">
+          <Tag>Power:</Tag>
+          <xy x="2" y="40"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#333333">
+          <Value>this.Heater_Power</Value>
+          <xy x="2" y="55"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#666666">
+          <Tag>Fault:</Tag>
+          <xy x="2" y="75"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#333333">
+          <Value>this.Heater_Fault</Value>
+          <xy x="2" y="90"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="RECT" color="#cc3300">
+          <Value/>
+          <xy x="3" y="101"/>
+          <dimension width="64" height="15"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="TEXT" color="#ffffff">
+          <Tag>HEATER</Tag>
+          <xy x="6" y="113"/>
+          <stroke Stroke="14"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>IECHeater</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>LDBI  R1          this.Heater_Cmd;
+MOVI  R2                    0;
+SDBI  R2          this.Heater_Power;
+SDBI  R2          this.Heater_On;
+JLEQ  R1  R2                6;
+MOVI  R3                  100;
+SDBI  R3          this.Heater_Power;
+MOVI  R3                    1;
+SDBI  R3          this.Heater_On;</code>
+    </LD_Unit>
+    <LD_Unit Name="PipeH" Group="Pipe" Width="120" Height="24">
+      <InParameter>
+        <p>Pipe</p>
+      </InParameter>
+      <lists>
+        <Item Type="RECT" color="#999999">
+          <Value/>
+          <xy x="0" y="2"/>
+          <dimension width="120" height="20"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Style="onoff:#3399ff" Type="LINE" color="#cccccc">
+          <Value>this.PipeH_Flow</Value>
+          <xy x="4" y="12"/>
+          <x2y2 x="116" y="12"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="8"/>
+        </Item>
+        <Item Type="LINE" color="#bfbfbf">
+          <Value/>
+          <xy x="6" y="4"/>
+          <x2y2 x="114" y="4"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="6" y="20"/>
+          <x2y2 x="114" y="20"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+        </Item>
+        <Item Type="RECT" color="#666666">
+          <Value/>
+          <xy x="0" y="0"/>
+          <dimension width="6" height="24"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#666666">
+          <Value/>
+          <xy x="114" y="0"/>
+          <dimension width="6" height="24"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>PipeH</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>ANDM R0 this;</code>
+    </LD_Unit>
+    <LD_Unit Name="PipeV" Group="Pipe" Width="24" Height="120">
+      <InParameter>
+        <p>Pipe</p>
+      </InParameter>
+      <lists>
+        <Item Type="RECT" color="#999999">
+          <Value/>
+          <xy x="2" y="0"/>
+          <dimension width="20" height="120"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Style="onoff:#3399ff" Type="LINE" color="#cccccc">
+          <Value>this.PipeV_Flow</Value>
+          <xy x="12" y="4"/>
+          <x2y2 x="12" y="116"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="8"/>
+        </Item>
+        <Item Type="LINE" color="#bfbfbf">
+          <Value/>
+          <xy x="4" y="6"/>
+          <x2y2 x="4" y="114"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="20" y="6"/>
+          <x2y2 x="20" y="114"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+        </Item>
+        <Item Type="RECT" color="#666666">
+          <Value/>
+          <xy x="0" y="0"/>
+          <dimension width="24" height="6"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#666666">
+          <Value/>
+          <xy x="0" y="114"/>
+          <dimension width="24" height="6"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>PipeV</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>ANDM R0 this;</code>
+    </LD_Unit>
+    <LD_Unit Name="PipeL" Group="Pipe" Width="40" Height="60">
+      <InParameter>
+        <p>Pipe</p>
+      </InParameter>
+      <lists>
+        <Item Type="RECT" color="#999999">
+          <Value/>
+          <xy x="0" y="0"/>
+          <dimension width="40" height="20"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#999999">
+          <Value/>
+          <xy x="20" y="0"/>
+          <dimension width="20" height="60"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Style="onoff:#3399ff" Type="LINE" color="#cccccc">
+          <Value>this.PipeL_Flow</Value>
+          <xy x="4" y="10"/>
+          <x2y2 x="30" y="10"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="8"/>
+        </Item>
+        <Item Style="onoff:#3399ff" Type="LINE" color="#cccccc">
+          <Value>this.PipeL_Flow</Value>
+          <xy x="30" y="10"/>
+          <x2y2 x="30" y="56"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="8"/>
+        </Item>
+        <Item Style="onoff:#3399ff" Type="CIRCLE" color="#cccccc">
+          <Value>this.PipeL_Flow</Value>
+          <xy x="26" y="6"/>
+          <dimension width="8" height="8"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#666666">
+          <Value/>
+          <xy x="0" y="0"/>
+          <dimension width="6" height="20"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#666666">
+          <Value/>
+          <xy x="20" y="54"/>
+          <dimension width="20" height="6"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>PipeL</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>ANDM R0 this;</code>
+    </LD_Unit>
+    <LD_Unit Name="IECTank" Group="TNK" Width="122" Height="120">
+      <InParameter>
+        <p>Tank</p>
+        <p>Data Source</p>
+      </InParameter>
+      <types>Tank typedef 
+{ 
+  Tank_Level:byte; 
+  Tank_Fill:byte; 
+  Tank_Warn:byte; 
+  Tank_Alarm:byte; 
+}</types>
+      <lists>
+        <Item Style=" Style=&quot;box&quot; " Type="RECT" color="#000000">
+          <Value/>
+          <xy x="0" y="20"/>
+          <dimension width="120" height="100"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Style=" Style=&quot;box&quot; " Type="RECT" color="#cccccc">
+          <Value/>
+          <xy x="2" y="18"/>
+          <dimension width="120" height="100"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="TEXT" color="#9999ff">
+          <Tag>this</Tag>
+          <xy x="1" y="14"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#666666">
+          <Tag>Level:</Tag>
+          <xy x="2" y="40"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#333333">
+          <Value>this.Tank_Level</Value>
+          <xy x="2" y="55"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#666666">
+          <Tag>Level:</Tag>
+          <xy x="2" y="75"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#333333">
+          <Value>this.Tank_Alarm</Value>
+          <xy x="2" y="90"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="RECT" color="#003366">
+          <Value/>
+          <xy x="3" y="101"/>
+          <dimension width="54" height="15"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="TEXT" color="#33ffff">
+          <Tag>TANK</Tag>
+          <xy x="6" y="113"/>
+          <stroke Stroke="14"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>IECTank</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>LDRI R1 argument1; 
+DIVI R1 51;
+SDBI R1 this.Tank_Level; 
+MOVI R2 70; 
+MOVI R3 0;
+SDBI R3 this.Tank_Alarm; 
+JLEQ R1 R2 3;
+ MOVI R1 1; 
+SDBI R1 this.Tank_Alarm;</code>
+    </LD_Unit>
+    <LD_Unit Name="Tank" Group="TNK" Width="150" Height="344">
+      <InParameter>
+        <p>Object</p>
+        <p>Data Source</p>
+      </InParameter>
+      <types>Tank typedef
+{
+  Tank_Level:byte; 
+  Tank_Fill:byte;      
+  Tank_Warn:byte;      
+  Tank_Alarm:byte; 
+}</types>
+      <lists>
+        <Item Type="CIRCLE" color="#8c8c8c">
+          <Value/>
+          <xy x="5" y="23"/>
+          <dimension width="136" height="136"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#b2b2b2">
+          <Value/>
+          <xy x="20" y="28"/>
+          <dimension width="100" height="100"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#cccccc">
+          <Value/>
+          <xy x="20" y="28"/>
+          <dimension width="80" height="80"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#ffffff">
+          <Value/>
+          <xy x="35" y="33"/>
+          <dimension width="20" height="20"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#898989">
+          <Value/>
+          <xy x="5" y="208"/>
+          <dimension width="136" height="136"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#b2b2b2">
+          <Value/>
+          <xy x="20" y="238"/>
+          <dimension width="100" height="100"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#bfbfbf">
+          <Value/>
+          <xy x="20" y="258"/>
+          <dimension width="80" height="80"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="CIRCLE" color="#d8d8d8">
+          <Value/>
+          <xy x="30" y="308"/>
+          <dimension width="20" height="20"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#999999">
+          <Value/>
+          <xy x="6" y="86"/>
+          <dimension width="136" height="204"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#b2b2b2">
+          <Value/>
+          <xy x="21" y="86"/>
+          <dimension width="100" height="204"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#cccccc">
+          <Value/>
+          <xy x="21" y="86"/>
+          <dimension width="80" height="204"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="LINE" color="#f2f2f2">
+          <Value/>
+          <xy x="0" y="84"/>
+          <x2y2 x="146" y="84"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="6"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="0" y="87"/>
+          <x2y2 x="146" y="87"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="6"/>
+        </Item>
+        <Item Type="LINE" color="#f2f2f2">
+          <Value/>
+          <xy x="0" y="284"/>
+          <x2y2 x="146" y="284"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="6"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="0" y="287"/>
+          <x2y2 x="146" y="287"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="6"/>
+        </Item>
+        <Item Type="RECT" color="#ffffff">
+          <Value/>
+          <xy x="42" y="119"/>
+          <dimension width="35" height="127"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#000000">
+          <Value/>
+          <xy x="39" y="119"/>
+          <dimension width="35" height="124"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#666666">
+          <Value/>
+          <xy x="39" y="119"/>
+          <dimension width="35" height="25"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#003f7f">
+          <Value/>
+          <xy x="39" y="219"/>
+          <dimension width="35" height="25"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="78" y="219"/>
+          <x2y2 x="97" y="219"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="1"/>
+        </Item>
+        <Item Style="scale=(0,80,56,234,56,129)" Type="LINE" color="#66ffff">
+          <Value>this.Tank_Level</Value>
+          <xy x="56" y="234"/>
+          <x2y2 x="56" y="129"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="20"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="78" y="169"/>
+          <x2y2 x="97" y="169"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="1"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="78" y="119"/>
+          <x2y2 x="97" y="119"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="1"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="78" y="194"/>
+          <x2y2 x="86" y="194"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="1"/>
+        </Item>
+        <Item Type="LINE" color="#666666">
+          <Value/>
+          <xy x="78" y="144"/>
+          <x2y2 x="86" y="144"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="1"/>
+        </Item>
+        <Item Type="TEXT" color="#ffffff">
+          <Tag>80</Tag>
+          <xy x="107" y="117"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#333333">
+          <Tag>80</Tag>
+          <xy x="106" y="117"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#ffffff">
+          <Tag>0</Tag>
+          <xy x="107" y="217"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#333333">
+          <Tag>0</Tag>
+          <xy x="106" y="217"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#ffffff">
+          <Tag>40</Tag>
+          <xy x="107" y="167"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#333333">
+          <Tag>40</Tag>
+          <xy x="106" y="167"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#6599ff">
+          <Tag>this</Tag>
+          <xy x="18" y="16"/>
+          <stroke Stroke="16"/>
+        </Item>
+        <Item Type="TEXT" color="#006666">
+          <Value>this.Tank_Level</Value>
+          <xy x="23" y="311"/>
+          <stroke Stroke="18"/>
+        </Item>
+        <Item Type="POLYGON" color="#ffffff">
+          <Value/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+          <polygon>
+            <point x="39" y="140"/>
+            <point x="57" y="117"/>
+            <point x="75" y="140"/>
+          </polygon>
+        </Item>
+        <Item Style="onoff:#ff0000" Type="POLYGON" color="#ffff00">
+          <Value>this.Tank_Alarm</Value>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+          <polygon>
+            <point x="42" y="138"/>
+            <point x="57" y="119"/>
+            <point x="72" y="138"/>
+          </polygon>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Tag>!</Tag>
+          <xy x="55" y="135"/>
+          <stroke Stroke="16"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>Boiler</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>LDRI R1 argument1; 
+DIVI R1 51;
+SDBI R1 this.Tank_Level; 
+MOVI R2 70; 
+MOVI R3 0;
+SDBI R3 this.Tank_Alarm; 
+JLEQ R1 R2 3;
+ MOVI R1 1; 
+SDBI R1 this.Tank_Alarm;</code>
+    </LD_Unit>
+    <LD_Unit Name="IECThermo" Group="TERM" Width="122" Height="120">
+      <InParameter>
+        <p>Object</p>
+        <p>Data Source</p>
+      </InParameter>
+      <types>Thermo typedef
+{
+  Thermo_Value:byte; 
+  Thermo_Warn:byte; 
+  Thermo_Alarm:byte; 
+}</types>
+      <lists>
+        <Item Type="RECT" color="#000000">
+          <Value/>
+          <xy x="0" y="20"/>
+          <dimension width="120" height="100"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#ffcccc">
+          <Value/>
+          <xy x="2" y="18"/>
+          <dimension width="120" height="100"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="TEXT" color="#9999ff">
+          <Tag>this</Tag>
+          <xy x="1" y="14"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#666666">
+          <Tag>Value</Tag>
+          <xy x="2" y="40"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#333333">
+          <Value>this.Thermo_Value</Value>
+          <xy x="2" y="55"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#666666">
+          <Tag>Alarm</Tag>
+          <xy x="2" y="75"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#333333">
+          <Value>this.Thermo_Alarm</Value>
+          <xy x="2" y="90"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="RECT" color="#99ccff">
+          <Value/>
+          <xy x="3" y="101"/>
+          <dimension width="54" height="15"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="TEXT" color="#ffff00">
+          <Tag>THERM</Tag>
+          <xy x="6" y="113"/>
+          <stroke Stroke="14"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>IECThermo</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>LDRI  R1       argument1;
+DIVI  R1                       41;
+SDBI  R1         this.Thermo_Value;
+MOVI  R2                       70;
+MOVI  R3                        0;
+SDBI  R3          this.Thermo_Warn;
+SDBI  R3         this.Thermo_Alarm;
+JLEQ  R1  R2                    7;
+MOVI  R3                        1;
+SDBI  R3          this.Thermo_Warn;
+MOVI  R2                       90;
+JLEQ  R1  R2                    3;
+MOVI  R3                        1;
+SDBI  R3         this.Thermo_Alarm;</code>
+    </LD_Unit>
+    <LD_Unit Name="Gauge" Group="Gauge" Width="129" Height="122">
+      <InParameter>
+        <p>Object</p>
+        <p>Source</p>
+      </InParameter>
+      <types>Gauge typedef
+{
+  Gauge_Value:byte; 
+  Gauge_Warn:byte; 
+  Gauge_Alarm:byte;
+  Gauge_Min:byte;
+  Gauge_Max:byte; 
+}</types>
+      <lists>
+        <Item Type="CIRCLE" color="#ffffff">
+          <Value/>
+          <xy x="7" y="21"/>
+          <dimension width="100" height="100"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="POLYGON" color="#9999ff">
+          <Value/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+          <polygon>
+            <point x="16" y="96"/>
+            <point x="57" y="71"/>
+            <point x="99" y="99"/>
+            <point x="91" y="109"/>
+            <point x="78" y="117"/>
+            <point x="63" y="121"/>
+            <point x="50" y="121"/>
+            <point x="40" y="119"/>
+            <point x="28" y="113"/>
+            <point x="20" y="105"/>
+            <point x="14" y="97"/>
+          </polygon>
+        </Item>
+        <Item Type="POLYGON" color="#ffff00">
+          <Value/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+          <polygon>
+            <point x="99" y="99"/>
+            <point x="103" y="93"/>
+            <point x="106" y="85"/>
+            <point x="108" y="77"/>
+            <point x="108" y="68"/>
+            <point x="106" y="58"/>
+            <point x="103" y="49"/>
+            <point x="100" y="43"/>
+            <point x="96" y="37"/>
+            <point x="90" y="32"/>
+            <point x="75" y="49"/>
+            <point x="78" y="52"/>
+            <point x="81" y="56"/>
+            <point x="83" y="60"/>
+            <point x="84" y="63"/>
+            <point x="85" y="67"/>
+            <point x="85" y="71"/>
+            <point x="85" y="74"/>
+            <point x="84" y="78"/>
+            <point x="83" y="82"/>
+            <point x="81" y="85"/>
+            <point x="80" y="86"/>
+          </polygon>
+        </Item>
+        <Item Type="CIRCLE" color="#999999">
+          <Value/>
+          <xy x="27" y="41"/>
+          <dimension width="60" height="60"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Style="rotate=(1000,4095,210,57,71,57,71,10,80 )" Type="LINE" color="#ff0000">
+          <Value>argument1</Value>
+          <xy x="57" y="71"/>
+          <x2y2 x="16" y="96"/>
+          <dimension width="0" height="0"/>
+          <stroke Stroke="2"/>
+        </Item>
+        <Item Type="CIRCLE" color="#666666">
+          <Value/>
+          <xy x="6" y="20"/>
+          <dimension width="102" height="102"/>
+          <stroke Stroke="3"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Tag>Bar</Tag>
+          <xy x="47" y="89"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#6699ff">
+          <Tag>this</Tag>
+          <xy x="18" y="16"/>
+          <stroke Stroke="16"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Tag>0</Tag>
+          <xy x="0" y="98"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Tag>100</Tag>
+          <xy x="105" y="98"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#cccccc">
+          <Tag>50</Tag>
+          <xy x="50" y="53"/>
+          <stroke Stroke="14"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>Press</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>ANDM R0 this;</code>
+    </LD_Unit>
+    <LD_Unit Name="IECGauge" Group="Gauge" Width="119" Height="117">
+      <InParameter>
+        <p>InData</p>
+        <p>Data Source</p>
+      </InParameter>
+      <types>Gauge typedef
+{
+  Gauge_Value:byte; 
+  Gauge_Warn:byte; 
+  Gauge_Alarm:byte;
+  Gauge_Min:byte;
+  Gauge_Max:byte; 
+}</types>
+      <lists>
+        <Item Style=" Style=&quot;box&quot; " Type="RECT" color="#000000">
+          <Value/>
+          <xy x="0" y="17"/>
+          <dimension width="117" height="100"/>
+          <stroke Stroke="2"/>
+        </Item>
+        <Item Style=" Style=&quot;box&quot; " Type="RECT" color="#ffffff">
+          <Value/>
+          <xy x="2" y="15"/>
+          <dimension width="117" height="100"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="TEXT" color="#99ccff">
+          <Tag>this</Tag>
+          <xy x="0" y="14"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#003399">
+          <Tag>Value</Tag>
+          <xy x="6" y="30"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Value>this.Gauge_Value</Value>
+          <xy x="6" y="45"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#003399">
+          <Tag>Warn</Tag>
+          <xy x="6" y="60"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Value>this.Gauge_Warn</Value>
+          <xy x="6" y="75"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#003399">
+          <Tag>Alarm</Tag>
+          <xy x="6" y="90"/>
+          <stroke Stroke="14"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Value>this.Gauge_Alarm</Value>
+          <xy x="6" y="105"/>
+          <stroke Stroke="14"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>IECGauge</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>LDRI  R1       argument1;
+DIVI  R1                       41;
+SDBI  R1         this.Gauge_Value;
+MOVI  R2                       70;
+MOVI  R3                        0;
+SDBI  R3          this.Gauge_Warn;
+SDBI  R3         this.Gauge_Alarm;
+JLEQ  R1  R2                    7;
+MOVI  R3                        1;
+SDBI  R3          this.Gauge_Warn;
+MOVI  R2                       90;
+JLEQ  R1  R2                    3;
+MOVI  R3                        1;
+SDBI  R3         this.Gauge_Alarm;</code>
+    </LD_Unit>
+    <LD_Unit Name="TablCol" Group="Tables" Width="203" Height="29">
+      <InParameter>
+        <p>Coll</p>
+        <p>data</p>
+      </InParameter>
+      <lists>
+        <Item Type="RECT" color="#496666">
+          <Value/>
+          <xy x="0" y="0"/>
+          <dimension width="100" height="29"/>
+          <stroke Stroke="1"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="RECT" color="#cccccc">
+          <Value>argument1</Value>
+          <xy x="103" y="0"/>
+          <dimension width="100" height="29"/>
+          <stroke Stroke="1"/>
+        </Item>
+        <Item Type="TEXT" color="#ffff66">
+          <Tag>this</Tag>
+          <xy x="13" y="17"/>
+          <stroke Stroke="10"/>
+        </Item>
+        <Item Type="TEXT" color="#ffffff">
+          <Value>argument1</Value>
+          <xy x="145" y="17"/>
+          <stroke Stroke="10"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>TablCol</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>ANDM R0 this;</code>
+    </LD_Unit>
+    <LD_Unit Name="TestBlocks" Group="TBLOK" Width="194" Height="173">
+      <InParameter>
+        <p>Coll</p>
+        <p>data</p>
+      </InParameter>
+      <lists>
+        <Item Type="RECT" color="#6699ff">
+          <Value/>
+          <xy x="0" y="38"/>
+          <dimension width="194" height="135"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Tag>Text</Tag>
+          <xy x="3" y="14"/>
+          <stroke Stroke="14"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>TestBlocks</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code/>
+    </LD_Unit>
+    <LD_Unit Name="TestBlock2" Group="TSBL" Width="175" Height="191">
+      <InParameter>
+        <p>Parameter</p>
+      </InParameter>
+      <lists>
+        <Item Type="RECT" color="#000000">
+          <Value/>
+          <xy x="0" y="32"/>
+          <dimension width="175" height="159"/>
+          <stroke Stroke="2"/>
+          <fill Fill="1"/>
+        </Item>
+        <Item Type="TEXT" color="#000000">
+          <Tag>Text</Tag>
+          <xy x="4" y="14"/>
+          <stroke Stroke="14"/>
+        </Item>
+      </lists>
+      <icon>
+        <Item Type="TEXT" color="#000000">
+          <Tag>TestBlock2</Tag>
+          <xy x="1" y="13"/>
+          <stroke Stroke="8"/>
+        </Item>
+      </icon>
+      <code>ANDM R0 this;</code>
+    </LD_Unit>
+  </LD>
+</Model>
