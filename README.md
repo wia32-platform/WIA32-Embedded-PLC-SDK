@@ -1,3 +1,4 @@
+<img width="1599" height="850" alt="IDErng" src="https://github.com/user-attachments/assets/a3aa175a-0e67-4aba-a0da-a4a20048587d" />
 # WIA32 Embedded PLC SDK
 
 All-in-one Software Development Kit for the **WIA32 Embedded PLC Platform** targeting ultra-low-resource microcontrollers (such as **STM32G030F6P6** with 32 KB Flash and 8 KB RAM).
